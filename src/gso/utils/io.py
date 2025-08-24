@@ -57,7 +57,6 @@ def load_gso_dataset(
             **{
                 k: v
                 for k, v in instance.items()
-                if not (k.startswith("gt_") or k.endswith("plans"))
             }
         )
         for instance in dataset

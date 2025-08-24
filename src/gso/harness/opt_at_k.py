@@ -285,7 +285,7 @@ def main():
     parser.add_argument(
         "--max_workers",
         type=int,
-        default=10,
+        default=1,
         help="Max workers for parallel processing",
     )
 
