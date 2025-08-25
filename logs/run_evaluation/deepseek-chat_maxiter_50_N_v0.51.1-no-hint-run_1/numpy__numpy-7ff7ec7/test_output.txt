@@ -1,0 +1,2896 @@
+Setting up tokens...
+Running performance test before patch...
+Running test /gso_test_0.py 5 times...
+  Iteration 1/5
+  Iteration 2/5
+  Iteration 3/5
+  Iteration 4/5
+  Iteration 5/5
+>>>>> Tests Passed
+Running test /gso_test_1.py 5 times...
+  Iteration 1/5
+  Iteration 2/5
+  Iteration 3/5
+  Iteration 4/5
+  Iteration 5/5
+>>>>> Tests Passed
+Running test /gso_test_2.py 5 times...
+  Iteration 1/5
+  Iteration 2/5
+  Iteration 3/5
+  Iteration 4/5
+  Iteration 5/5
+>>>>> Tests Passed
+Running test /gso_test_3.py 5 times...
+  Iteration 1/5
+  Iteration 2/5
+  Iteration 3/5
+  Iteration 4/5
+  Iteration 5/5
+>>>>> Tests Passed
+Running test /gso_test_4.py 5 times...
+  Iteration 1/5
+  Iteration 2/5
+  Iteration 3/5
+  Iteration 4/5
+  Iteration 5/5
+>>>>> Tests Passed
+Running test /gso_test_5.py 5 times...
+  Iteration 1/5
+  Iteration 2/5
+  Iteration 3/5
+  Iteration 4/5
+  Iteration 5/5
+>>>>> Tests Passed
+Running test /gso_test_6.py 5 times...
+  Iteration 1/5
+  Iteration 2/5
+  Iteration 3/5
+  Iteration 4/5
+  Iteration 5/5
+>>>>> Tests Passed
+Running test /gso_test_7.py 5 times...
+  Iteration 1/5
+  Iteration 2/5
+  Iteration 3/5
+  Iteration 4/5
+  Iteration 5/5
+>>>>> Tests Passed
+Running test /gso_test_8.py 5 times...
+  Iteration 1/5
+  Iteration 2/5
+  Iteration 3/5
+  Iteration 4/5
+  Iteration 5/5
+>>>>> Tests Passed
+Running test /gso_test_9.py 5 times...
+  Iteration 1/5
+  Iteration 2/5
+  Iteration 3/5
+  Iteration 4/5
+  Iteration 5/5
+>>>>> Tests Passed
+Running test /gso_test_10.py 5 times...
+  Iteration 1/5
+  Iteration 2/5
+  Iteration 3/5
+  Iteration 4/5
+  Iteration 5/5
+>>>>> Tests Passed
+Running test /gso_test_11.py 5 times...
+  Iteration 1/5
+  Iteration 2/5
+  Iteration 3/5
+  Iteration 4/5
+  Iteration 5/5
+>>>>> Tests Passed
+Running test /gso_test_12.py 5 times...
+  Iteration 1/5
+  Iteration 2/5
+  Iteration 3/5
+  Iteration 4/5
+  Iteration 5/5
+>>>>> Tests Passed
+Running test /gso_test_13.py 5 times...
+  Iteration 1/5
+  Iteration 2/5
+  Iteration 3/5
+  Iteration 4/5
+  Iteration 5/5
+>>>>> Tests Passed
+Running test /gso_test_14.py 5 times...
+  Iteration 1/5
+  Iteration 2/5
+  Iteration 3/5
+  Iteration 4/5
+  Iteration 5/5
+>>>>> Tests Passed
+Running test /gso_test_15.py 5 times...
+  Iteration 1/5
+  Iteration 2/5
+  Iteration 3/5
+  Iteration 4/5
+  Iteration 5/5
+>>>>> Tests Passed
+Running test /gso_test_16.py 5 times...
+  Iteration 1/5
+  Iteration 2/5
+  Iteration 3/5
+  Iteration 4/5
+  Iteration 5/5
+>>>>> Tests Passed
+Running test /gso_test_17.py 5 times...
+  Iteration 1/5
+  Iteration 2/5
+  Iteration 3/5
+  Iteration 4/5
+  Iteration 5/5
+>>>>> Tests Passed
+Applying patch...
+/tmp/patch.diff:9: trailing whitespace.
+    
+/tmp/patch.diff:19: trailing whitespace.
+    
+/tmp/patch.diff:23: trailing whitespace.
+    
+/tmp/patch.diff:26: trailing whitespace.
+    
+/tmp/patch.diff:31: trailing whitespace.
+    
+Checking patch numpy/_core/numeric.py...
+Checking patch pyproject.toml...
+error: while searching for:
+build-backend = "mesonpy"
+requires = [
+    "meson-python>=0.15.0",
+    "Cython>=3.0",
+]
+
+[project]
+
+error: patch failed: pyproject.toml:2
+error: pyproject.toml: patch does not apply
+/tmp/patch.diff:9: trailing whitespace.
+    
+/tmp/patch.diff:19: trailing whitespace.
+    
+/tmp/patch.diff:23: trailing whitespace.
+    
+/tmp/patch.diff:26: trailing whitespace.
+    
+/tmp/patch.diff:31: trailing whitespace.
+    
+Checking patch numpy/_core/numeric.py...
+Checking patch pyproject.toml...
+error: while searching for:
+build-backend = "mesonpy"
+requires = [
+    "meson-python>=0.15.0",
+    "Cython>=3.0",
+]
+
+[project]
+
+error: patch failed: pyproject.toml:2
+error: pyproject.toml: patch does not apply
+/tmp/patch.diff:9: trailing whitespace.
+    
+/tmp/patch.diff:19: trailing whitespace.
+    
+/tmp/patch.diff:23: trailing whitespace.
+    
+/tmp/patch.diff:26: trailing whitespace.
+    
+/tmp/patch.diff:31: trailing whitespace.
+    
+Checking patch numpy/_core/numeric.py...
+Checking patch pyproject.toml...
+error: while searching for:
+build-backend = "mesonpy"
+requires = [
+    "meson-python>=0.15.0",
+    "Cython>=3.0",
+]
+
+[project]
+
+error: patch failed: pyproject.toml:2
+Applied patch numpy/_core/numeric.py cleanly.
+Applying patch pyproject.toml with 1 reject...
+Rejected hunk #1.
+patching file numpy/_core/numeric.py
+Reversed (or previously applied) patch detected!  Assuming -R.
+patching file pyproject.toml
+Reversed (or previously applied) patch detected!  Assuming -R.
+Successfully applied patch using patch command
+>>>>> Applied Patch
+Installing repo...
+Using CPython 3.11.5 interpreter at: /opt/miniconda3/bin/python3.11
+Creating virtual environment at: .venv
+/testbed/.venv/bin/python
+Python 3.11.5
+Resolved 1 package in 6ms
+  × Failed to build `numpy @ file:///testbed`
+  ╰─▶ Build backend failed to build wheel through `build_wheel` (exit status:
+      1)
+
+      [stdout]
+      + /root/.cache/uv/builds-v0/.tmp2pfb69/bin/python
+      /testbed/vendored-meson/meson/meson.py
+      setup /testbed /testbed/.mesonpy-qmfz15pb
+      -Dbuildtype=release -Db_ndebug=if-release -Db_vscrt=md
+      --native-file=/testbed/.mesonpy-qmfz15pb/meson-python-native-file.ini
+      The Meson build system
+      Version: 1.2.99
+      Source dir: /testbed
+      Build dir: /testbed/.mesonpy-qmfz15pb
+      Build type: native build
+      Project name: NumPy
+      Project version: 2.0.0.dev0+git20231107.14f2257
+      C compiler for the host machine: cc (gcc 11.4.0 "cc (Ubuntu
+      11.4.0-1ubuntu1~22.04) 11.4.0")
+      C linker for the host machine: cc ld.bfd 2.38
+      C++ compiler for the host machine: c++ (gcc 11.4.0 "c++ (Ubuntu
+      11.4.0-1ubuntu1~22.04) 11.4.0")
+      C++ linker for the host machine: c++ ld.bfd 2.38
+      Cython compiler for the host machine: cython (cython 3.1.3)
+      Host machine cpu family: x86_64
+      Host machine cpu: x86_64
+      Program python found: YES
+      (/root/.cache/uv/builds-v0/.tmp2pfb69/bin/python)
+      Found pkg-config: /usr/bin/pkg-config (0.29.2)
+      Run-time dependency python found: YES 3.11
+      Has header "Python.h" with dependency python-3.11: YES
+      Compiler for C supports arguments -fno-strict-aliasing: YES
+      Test features "SSE SSE2 SSE3" : Supported
+      Test features "SSSE3" : Supported
+      Test features "SSE41" : Supported
+      Test features "POPCNT" : Supported
+      Test features "SSE42" : Supported
+      Test features "AVX" : Supported
+      Test features "F16C" : Supported
+      Test features "FMA3" : Supported
+      Test features "AVX2" : Supported
+      Test features "AVX512F" : Supported
+      Test features "AVX512CD" : Supported
+      Test features "AVX512_KNL" : Supported
+      Test features "AVX512_KNM" : Supported
+      Test features "AVX512_SKX" : Supported
+      Test features "AVX512_CLX" : Supported
+      Test features "AVX512_CNL" : Supported
+      Test features "AVX512_ICL" : Supported
+      Test features "AVX512_SPR" : Unsupported due to Arguments "-msse,
+      -msse2, -msse3, -mssse3, -msse4.1, -mpopcnt, -msse4.2, -mavx, -mf16c,
+      -mfma, -mavx2, -mno-mmx, -mavx512f, -mavx512cd, -mavx512vl, -mavx512bw,
+      -mavx512dq, -mavx512vnni, -mavx512ifma, -mavx512vbmi, -mavx512vbmi2,
+      -mavx512bitalg, -mavx512vpopcntdq, -mavx512fp16" are not supported
+      Configuring npy_cpu_dispatch_config.h using configuration
+      Message:
+      CPU Optimization Options
+        baseline:
+          Requested : min
+          Enabled   : SSE SSE2 SSE3
+        dispatch:
+          Requested : max -xop -fma4
+          Enabled   : SSSE3 SSE41 POPCNT SSE42 AVX F16C FMA3 AVX2 AVX512F
+      AVX512CD AVX512_KNL AVX512_KNM AVX512_SKX AVX512_CLX AVX512_CNL
+      AVX512_ICL
+
+      Library m found: YES
+      Run-time dependency scipy-openblas found: NO (tried pkgconfig)
+      Run-time dependency mkl found: NO (tried pkgconfig and system)
+      Run-time dependency mkl found: NO (tried pkgconfig and system)
+      Run-time dependency accelerate found: NO (tried system)
+      Run-time dependency openblas found: YES 0.3.20
+      Message: BLAS symbol suffix:
+      Run-time dependency mkl found: NO (tried pkgconfig and system)
+      Run-time dependency accelerate found: NO (tried system)
+      Run-time dependency openblas found: YES 0.3.20
+      Program _build_utils/process_src_template.py found:
+      YES (/root/.cache/uv/builds-v0/.tmp2pfb69/bin/python
+      /testbed/numpy/_build_utils/process_src_template.py)
+      Program _build_utils/tempita.py found: YES
+      (/root/.cache/uv/builds-v0/.tmp2pfb69/bin/python
+      /testbed/numpy/_build_utils/tempita.py)
+      Configuring __config__.py using configuration
+      Checking for size of "short" : 2
+      Checking for size of "int" : 4
+      Checking for size of "long" : 8
+      Checking for size of "long long" : 8
+      Checking for size of "float" : 4
+      Checking for size of "double" : 8
+      Checking for size of "long double" : 16
+      Checking for size of "off_t" : 8
+      Checking for size of "Py_intptr_t" with dependency python-3.11: 8
+      Checking for size of "PY_LONG_LONG" with dependency python-3.11: 8
+      Has header "complex.h" : YES
+      Checking for type "complex float" : YES
+      Checking for size of "complex float" : 8
+      Checking for type "complex double" : YES
+      Checking for size of "complex double" : 16
+      Checking for type "complex long double" : YES
+      Checking for size of "complex long double" : 32
+      Checking for function "sin" with dependency -lm: YES
+      Checking for function "cos" with dependency -lm: YES
+      Checking for function "tan" with dependency -lm: YES
+      Checking for function "sinh" with dependency -lm: YES
+      Checking for function "cosh" with dependency -lm: YES
+      Checking for function "tanh" with dependency -lm: YES
+      Checking for function "fabs" with dependency -lm: YES
+      Checking for function "floor" with dependency -lm: YES
+      Checking for function "ceil" with dependency -lm: YES
+      Checking for function "sqrt" with dependency -lm: YES
+      Checking for function "log10" with dependency -lm: YES
+      Checking for function "log" with dependency -lm: YES
+      Checking for function "exp" with dependency -lm: YES
+      Checking for function "asin" with dependency -lm: YES
+      Checking for function "acos" with dependency -lm: YES
+      Checking for function "atan" with dependency -lm: YES
+      Checking for function "fmod" with dependency -lm: YES
+      Checking for function "modf" with dependency -lm: YES
+      Checking for function "frexp" with dependency -lm: YES
+      Checking for function "ldexp" with dependency -lm: YES
+      Checking for function "expm1" with dependency -lm: YES
+      Checking for function "log1p" with dependency -lm: YES
+      Checking for function "acosh" with dependency -lm: YES
+      Checking for function "asinh" with dependency -lm: YES
+      Checking for function "atanh" with dependency -lm: YES
+      Checking for function "rint" with dependency -lm: YES
+      Checking for function "trunc" with dependency -lm: YES
+      Checking for function "exp2" with dependency -lm: YES
+      Checking for function "copysign" with dependency -lm: YES
+      Checking for function "nextafter" with dependency -lm: YES
+      Checking for function "cbrt" with dependency -lm: YES
+      Checking for function "log2" with dependency -lm: YES
+      Checking for function "pow" with dependency -lm: YES
+      Checking for function "hypot" with dependency -lm: YES
+      Checking for function "atan2" with dependency -lm: YES
+      Checking for function "csin" with dependency -lm: YES
+      Checking for function "csinh" with dependency -lm: YES
+      Checking for function "ccos" with dependency -lm: YES
+      Checking for function "ccosh" with dependency -lm: YES
+      Checking for function "ctan" with dependency -lm: YES
+      Checking for function "ctanh" with dependency -lm: YES
+      Checking for function "creal" with dependency -lm: YES
+      Checking for function "cimag" with dependency -lm: YES
+      Checking for function "conj" with dependency -lm: YES
+      Checking for function "strtoll" : YES
+      Checking for function "strtoull" : YES
+      Checking for function "cabs" with dependency -lm: YES
+      Checking for function "cabsf" with dependency -lm: YES
+      Checking for function "cabsl" with dependency -lm: YES
+      Checking for function "cacos" with dependency -lm: YES
+      Checking for function "cacosf" with dependency -lm: YES
+      Checking for function "cacosl" with dependency -lm: YES
+      Checking for function "cacosh" with dependency -lm: YES
+      Checking for function "cacoshf" with dependency -lm: YES
+      Checking for function "cacoshl" with dependency -lm: YES
+      Checking for function "carg" with dependency -lm: YES
+      Checking for function "cargf" with dependency -lm: YES
+      Checking for function "cargl" with dependency -lm: YES
+      Checking for function "casin" with dependency -lm: YES
+      Checking for function "casinf" with dependency -lm: YES
+      Checking for function "casinl" with dependency -lm: YES
+      Checking for function "casinh" with dependency -lm: YES
+      Checking for function "casinhf" with dependency -lm: YES
+      Checking for function "casinhl" with dependency -lm: YES
+      Checking for function "catan" with dependency -lm: YES
+      Checking for function "catanf" with dependency -lm: YES
+      Checking for function "catanl" with dependency -lm: YES
+      Checking for function "catanh" with dependency -lm: YES
+      Checking for function "catanhf" with dependency -lm: YES
+      Checking for function "catanhl" with dependency -lm: YES
+      Checking for function "cexp" with dependency -lm: YES
+      Checking for function "cexpf" with dependency -lm: YES
+      Checking for function "cexpl" with dependency -lm: YES
+      Checking for function "clog" with dependency -lm: YES
+      Checking for function "clogf" with dependency -lm: YES
+      Checking for function "clogl" with dependency -lm: YES
+      Checking for function "cpow" with dependency -lm: YES
+      Checking for function "cpowf" with dependency -lm: YES
+      Checking for function "cpowl" with dependency -lm: YES
+      Checking for function "csqrt" with dependency -lm: YES
+      Checking for function "csqrtf" with dependency -lm: YES
+      Checking for function "csqrtl" with dependency -lm: YES
+      Checking for function "csin" with dependency -lm: YES (cached)
+      Checking for function "csinf" with dependency -lm: YES
+      Checking for function "csinl" with dependency -lm: YES
+      Checking for function "csinh" with dependency -lm: YES (cached)
+      Checking for function "csinhf" with dependency -lm: YES
+      Checking for function "csinhl" with dependency -lm: YES
+      Checking for function "ccos" with dependency -lm: YES (cached)
+      Checking for function "ccosf" with dependency -lm: YES
+      Checking for function "ccosl" with dependency -lm: YES
+      Checking for function "ccosh" with dependency -lm: YES (cached)
+      Checking for function "ccoshf" with dependency -lm: YES
+      Checking for function "ccoshl" with dependency -lm: YES
+      Checking for function "ctan" with dependency -lm: YES (cached)
+      Checking for function "ctanf" with dependency -lm: YES
+      Checking for function "ctanl" with dependency -lm: YES
+      Checking for function "ctanh" with dependency -lm: YES (cached)
+      Checking for function "ctanhf" with dependency -lm: YES
+      Checking for function "ctanhl" with dependency -lm: YES
+      Checking for function "isfinite" with dependency -lm: YES
+      Header "Python.h" has symbol "isfinite" with dependency python-3.11: YES
+      Checking for function "isinf" with dependency -lm: YES
+      Header "Python.h" has symbol "isinf" with dependency python-3.11: YES
+      Checking for function "isnan" with dependency -lm: YES
+      Header "Python.h" has symbol "isnan" with dependency python-3.11: YES
+      Checking for function "signbit" with dependency -lm: YES
+      Header "Python.h" has symbol "signbit" with dependency python-3.11: YES
+      Checking for function "fallocate" : YES
+      Header "Python.h" has symbol "HAVE_FTELLO" with dependency python-3.11:
+      YES
+      Header "Python.h" has symbol "HAVE_FSEEKO" with dependency python-3.11:
+      YES
+      Checking for function "backtrace" : YES
+      Checking for function "madvise" : YES
+      Has header "features.h" : YES
+      Has header "xlocale.h" : NO
+      Has header "dlfcn.h" : YES
+      Has header "execinfo.h" : YES
+      Has header "libunwind.h" : NO
+      Has header "sys/mman.h" : YES
+      Checking for function "strtold_l" : YES
+      Compiler for C supports arguments -O3: YES
+      Has header "endian.h" : YES
+      Has header "sys/endian.h" : NO
+      Header "inttypes.h" has symbol "PRIdPTR" : YES
+      Compiler for C supports function attribute visibility:hidden: YES
+      Configuring config.h using configuration
+      Configuring _numpyconfig.h using configuration
+      Configuring npymath.ini using configuration
+      Configuring mlib.ini using configuration
+      Generating multi-targets for "_umath_tests.dispatch.h"
+        Enabled targets: AVX2, SSE41, baseline
+      Generating multi-targets for "argfunc.dispatch.h"
+        Enabled targets: AVX512_SKX, AVX2, SSE42, baseline
+      Generating multi-targets for "simd_qsort.dispatch.h"
+        Enabled targets: AVX512_SKX
+      Generating multi-targets for "simd_qsort_16bit.dispatch.h"
+        Enabled targets: AVX512_ICL
+      Generating multi-targets for "loops_arithm_fp.dispatch.h"
+        Enabled targets: FMA3__AVX2, baseline
+      Generating multi-targets for "loops_arithmetic.dispatch.h"
+        Enabled targets: AVX512_SKX, AVX512F, AVX2, SSE41, baseline
+      Generating multi-targets for "loops_comparison.dispatch.h"
+        Enabled targets: AVX512_SKX, AVX512F, AVX2, SSE42, baseline
+      Generating multi-targets for "loops_exponent_log.dispatch.h"
+        Enabled targets: AVX512_SKX, AVX512F, FMA3__AVX2, baseline
+      Generating multi-targets for "loops_hyperbolic.dispatch.h"
+        Enabled targets: AVX512_SKX, FMA3__AVX2, baseline
+      Generating multi-targets for "loops_logical.dispatch.h"
+        Enabled targets: AVX512_SKX, AVX2, baseline
+      Generating multi-targets for "loops_minmax.dispatch.h"
+        Enabled targets: AVX512_SKX, AVX2, baseline
+      Generating multi-targets for "loops_modulo.dispatch.h"
+        Enabled targets: baseline
+      Generating multi-targets for "loops_trigonometric.dispatch.h"
+        Enabled targets: AVX512F, FMA3__AVX2, baseline
+      Generating multi-targets for "loops_umath_fp.dispatch.h"
+        Enabled targets: AVX512_SKX, baseline
+      Generating multi-targets for "loops_unary.dispatch.h"
+        Enabled targets: AVX512_SKX, AVX2, baseline
+      Generating multi-targets for "loops_unary_fp.dispatch.h"
+        Enabled targets: SSE41, baseline
+      Generating multi-targets for "loops_unary_fp_le.dispatch.h"
+        Enabled targets: SSE41, baseline
+      Generating multi-targets for "loops_unary_complex.dispatch.h"
+        Enabled targets: AVX512F, FMA3__AVX2, baseline
+      Generating multi-targets for "loops_autovec.dispatch.h"
+        Enabled targets: AVX2, baseline
+      Generating multi-targets for "_simd.dispatch.h"
+        Enabled targets: SSE42, AVX2, FMA3, FMA3__AVX2, AVX512F, AVX512_SKX,
+      baseline
+      Build targets in project: 101
+
+      NumPy 2.0.0.dev0+git20231107.14f2257
+
+        User defined options
+          Native files: /testbed/.mesonpy-qmfz15pb/meson-python-native-file.ini
+          buildtype   : release
+          b_ndebug    : if-release
+          b_vscrt     : md
+
+      Found ninja-1.13.0.git.kitware.jobserver-pipe-1 at
+      /root/.cache/uv/builds-v0/.tmp2pfb69/bin/ninja
+      + /root/.cache/uv/builds-v0/.tmp2pfb69/bin/ninja
+      [1/496] Generating
+      'numpy/_core/libargfunc.dispatch.h_AVX512_SKX.a.p/npy_sort.h'
+      [2/496] Generating numpy/_core/npy_math_internal.h with a custom command
+      [3/496] Generating 'numpy/_core/libnpymath.a.p/ieee754.c'
+      [4/496] Generating 'numpy/_core/libnpymath.a.p/npy_math_complex.c'
+      [5/496] Generating
+      'numpy/_core/libargfunc.dispatch.h_baseline.a.p/npy_sort.h'
+      [6/496] Generating
+      'numpy/_core/libargfunc.dispatch.h_AVX2.a.p/arraytypes.h'
+      [7/496] Generating
+      'numpy/_core/libargfunc.dispatch.h_SSE42.a.p/arraytypes.h'
+      [8/496] Generating
+      'numpy/_core/libargfunc.dispatch.h_baseline.a.p/arraytypes.h'
+      [9/496] Generating
+      'numpy/_core/libargfunc.dispatch.h_AVX512_SKX.a.p/arraytypes.h'
+      [10/496] Generating
+      'numpy/_core/libargfunc.dispatch.h_AVX512_SKX.a.p/argfunc.dispatch.c'
+      [11/496] Generating
+      'numpy/_core/libargfunc.dispatch.h_AVX2.a.p/argfunc.dispatch.c'
+      [12/496] Generating
+      'numpy/_core/libargfunc.dispatch.h_SSE42.a.p/npy_sort.h'
+      [13/496] Generating numpy/__init__.cython-30.pxd with a custom command
+      [14/496] Generating numpy/__init__.pxd with a custom command
+      [15/496] Generating
+      'numpy/_core/libargfunc.dispatch.h_baseline.a.p/argfunc.dispatch.c'
+      [16/496] Generating numpy/_core/__umath_generated with a custom command
+      [17/496] Generating numpy/__init__.py with a custom command
+      [18/496] Generating
+      'numpy/_core/libargfunc.dispatch.h_AVX2.a.p/npy_sort.h'
+      [19/496] Generating
+      'numpy/_core/libsimd_qsort.dispatch.h_AVX512_SKX.a.p/arraytypes.h'
+      [20/496] Generating
+      'numpy/_core/libsimd_qsort.dispatch.h_AVX512_SKX.a.p/npy_sort.h'
+      [21/496] Generating
+      'numpy/_core/libargfunc.dispatch.h_SSE42.a.p/argfunc.dispatch.c'
+      [22/496] Generating
+      'numpy/_core/libsimd_qsort_16bit.dispatch.h_AVX512_ICL.a.p/npy_sort.h'
+      [23/496] Generating
+      'numpy/_core/libloops_arithm_fp.dispatch.h_baseline.a.p/loops_utils.h'
+      [24/496] Generating
+      'numpy/_core/libloops_arithmetic.dispatch.h_baseline.a.p/loops_utils.h'
+      [25/496] Generating
+      'numpy/_core/libloops_arithmetic.dispatch.h_baseline.a.p/loops_arithmetic.dispatch.c'
+      [26/496] Generating
+      'numpy/_core/libsimd_qsort_16bit.dispatch.h_AVX512_ICL.a.p/arraytypes.h'
+      [27/496] Generating
+      'numpy/_core/libloops_arithm_fp.dispatch.h_FMA3__AVX2.a.p/loops_utils.h'
+      [28/496] Generating
+      'numpy/_core/libloops_arithmetic.dispatch.h_AVX512_SKX.a.p/loops_utils.h'
+      [29/496] Generating
+      'numpy/_core/libloops_arithmetic.dispatch.h_AVX512_SKX.a.p/loops_arithmetic.dispatch.c'
+      [30/496] Generating
+      'numpy/_core/libloops_arithm_fp.dispatch.h_baseline.a.p/loops_arithm_fp.dispatch.c'
+      [31/496] Generating
+      'numpy/_core/libloops_arithm_fp.dispatch.h_FMA3__AVX2.a.p/loops_arithm_fp.dispatch.c'
+      [32/496] Generating
+      'numpy/_core/libloops_arithmetic.dispatch.h_AVX512_SKX.a.p/loops.h'
+      [33/496] Generating
+      'numpy/_core/libloops_arithmetic.dispatch.h_baseline.a.p/loops.h'
+      [34/496] Generating
+      'numpy/_core/libloops_arithmetic.dispatch.h_AVX512F.a.p/loops_arithmetic.dispatch.c'
+      [35/496] Generating
+      'numpy/_core/libloops_arithm_fp.dispatch.h_FMA3__AVX2.a.p/loops.h'
+      [36/496] Generating
+      'numpy/_core/libloops_arithm_fp.dispatch.h_baseline.a.p/loops.h'
+      [37/496] Generating
+      'numpy/_core/libloops_arithmetic.dispatch.h_AVX512F.a.p/loops_utils.h'
+      [38/496] Generating
+      'numpy/_core/libloops_arithmetic.dispatch.h_AVX2.a.p/loops.h'
+      [39/496] Generating
+      'numpy/_core/libloops_arithmetic.dispatch.h_AVX2.a.p/loops_utils.h'
+      [40/496] Generating
+      'numpy/_core/libloops_arithmetic.dispatch.h_AVX2.a.p/loops_arithmetic.dispatch.c'
+      [41/496] Generating
+      'numpy/_core/libloops_arithmetic.dispatch.h_SSE41.a.p/loops.h'
+      [42/496] Generating
+      'numpy/_core/libloops_arithmetic.dispatch.h_SSE41.a.p/loops_utils.h'
+      [43/496] Generating
+      'numpy/_core/libloops_arithmetic.dispatch.h_SSE41.a.p/loops_arithmetic.dispatch.c'
+      [44/496] Generating
+      'numpy/_core/libloops_comparison.dispatch.h_baseline.a.p/loops_utils.h'
+      [45/496] Generating
+      'numpy/_core/libloops_arithmetic.dispatch.h_AVX512F.a.p/loops.h'
+      [46/496] Generating
+      'numpy/_core/libloops_comparison.dispatch.h_AVX512_SKX.a.p/loops_utils.h'
+      [47/496] Generating
+      'numpy/_core/libloops_comparison.dispatch.h_baseline.a.p/loops.h'
+      [48/496] Generating
+      'numpy/_core/libloops_comparison.dispatch.h_AVX512F.a.p/loops_utils.h'
+      [49/496] Generating
+      'numpy/_core/libloops_comparison.dispatch.h_AVX2.a.p/loops_utils.h'
+      [50/496] Generating
+      'numpy/_core/libloops_comparison.dispatch.h_AVX512_SKX.a.p/loops.h'
+      [51/496] Generating
+      'numpy/_core/libloops_comparison.dispatch.h_baseline.a.p/loops_comparison.dispatch.c'
+      [52/496] Generating
+      'numpy/_core/libloops_comparison.dispatch.h_AVX512_SKX.a.p/loops_comparison.dispatch.c'
+      [53/496] Generating
+      'numpy/_core/libloops_comparison.dispatch.h_AVX512F.a.p/loops.h'
+      [54/496] Generating
+      'numpy/_core/libloops_comparison.dispatch.h_SSE42.a.p/loops_utils.h'
+      [55/496] Generating
+      'numpy/_core/libloops_exponent_log.dispatch.h_baseline.a.p/loops_utils.h'
+      [56/496] Generating
+      'numpy/_core/libloops_exponent_log.dispatch.h_AVX512_SKX.a.p/loops_utils.h'
+      [57/496] Generating
+      'numpy/_core/libloops_comparison.dispatch.h_AVX2.a.p/loops.h'
+      [58/496] Generating
+      'numpy/_core/libloops_comparison.dispatch.h_AVX512F.a.p/loops_comparison.dispatch.c'
+      [59/496] Generating
+      'numpy/_core/libloops_exponent_log.dispatch.h_baseline.a.p/loops.h'
+      [60/496] Generating
+      'numpy/_core/libloops_exponent_log.dispatch.h_AVX512_SKX.a.p/loops_exponent_log.dispatch.c'
+      [61/496] Generating
+      'numpy/_core/libloops_comparison.dispatch.h_SSE42.a.p/loops.h'
+      [62/496] Generating
+      'numpy/_core/libloops_exponent_log.dispatch.h_baseline.a.p/loops_exponent_log.dispatch.c'
+      [63/496] Generating
+      'numpy/_core/libloops_comparison.dispatch.h_AVX2.a.p/loops_comparison.dispatch.c'
+      [64/496] Generating
+      'numpy/_core/libloops_comparison.dispatch.h_SSE42.a.p/loops_comparison.dispatch.c'
+      [65/496] Generating
+      'numpy/_core/libloops_exponent_log.dispatch.h_AVX512_SKX.a.p/loops.h'
+      [66/496] Generating
+      'numpy/_core/libloops_exponent_log.dispatch.h_AVX512F.a.p/loops_exponent_log.dispatch.c'
+      [67/496] Generating
+      'numpy/_core/libloops_hyperbolic.dispatch.h_baseline.a.p/loops_utils.h'
+      [68/496] Generating
+      'numpy/_core/libloops_hyperbolic.dispatch.h_AVX512_SKX.a.p/loops_utils.h'
+      [69/496] Generating
+      'numpy/_core/libloops_exponent_log.dispatch.h_FMA3__AVX2.a.p/loops.h'
+      [70/496] Generating
+      'numpy/_core/libloops_exponent_log.dispatch.h_FMA3__AVX2.a.p/loops_exponent_log.dispatch.c'
+      [71/496] Generating
+      'numpy/_core/libloops_exponent_log.dispatch.h_AVX512F.a.p/loops_utils.h'
+      [72/496] Generating numpy/_core/__ufunc_api with a custom command
+      [73/496] Generating
+      'numpy/_core/libloops_exponent_log.dispatch.h_AVX512F.a.p/loops.h'
+      [74/496] Generating
+      'numpy/_core/libloops_exponent_log.dispatch.h_FMA3__AVX2.a.p/loops_utils.h'
+      [75/496] Generating
+      'numpy/_core/libloops_hyperbolic.dispatch.h_baseline.a.p/loops_hyperbolic.dispatch.c'
+      [76/496] Generating
+      'numpy/_core/libloops_hyperbolic.dispatch.h_AVX512_SKX.a.p/loops_hyperbolic.dispatch.c'
+      [77/496] Generating
+      'numpy/_core/libloops_hyperbolic.dispatch.h_FMA3__AVX2.a.p/loops_utils.h'
+      [78/496] Generating
+      'numpy/_core/libloops_hyperbolic.dispatch.h_FMA3__AVX2.a.p/loops_hyperbolic.dispatch.c'
+      [79/496] Generating
+      'numpy/_core/libloops_hyperbolic.dispatch.h_baseline.a.p/loops.h'
+      [80/496] Generating
+      'numpy/_core/libloops_hyperbolic.dispatch.h_AVX512_SKX.a.p/loops.h'
+      [81/496] Generating
+      'numpy/_core/libloops_logical.dispatch.h_baseline.a.p/loops.h'
+      [82/496] Generating
+      'numpy/_core/libloops_logical.dispatch.h_baseline.a.p/loops_utils.h'
+      [83/496] Generating
+      'numpy/_core/libloops_logical.dispatch.h_baseline.a.p/loops_logical.dispatch.c'
+      [84/496] Generating
+      'numpy/_core/libloops_logical.dispatch.h_AVX512_SKX.a.p/loops_logical.dispatch.c'
+      [85/496] Generating
+      'numpy/_core/libloops_logical.dispatch.h_AVX2.a.p/loops_logical.dispatch.c'
+      [86/496] Generating
+      'numpy/_core/libloops_hyperbolic.dispatch.h_FMA3__AVX2.a.p/loops.h'
+      [87/496] Generating
+      'numpy/_core/libloops_logical.dispatch.h_AVX512_SKX.a.p/loops.h'
+      [88/496] Generating
+      'numpy/_core/libloops_logical.dispatch.h_AVX512_SKX.a.p/loops_utils.h'
+      [89/496] Generating numpy/_core/__multiarray_api with a custom command
+      [90/496] Generating
+      'numpy/_core/libloops_logical.dispatch.h_AVX2.a.p/loops.h'
+      [91/496] Generating
+      'numpy/_core/libloops_logical.dispatch.h_AVX2.a.p/loops_utils.h'
+      [92/496] Generating
+      'numpy/_core/libloops_minmax.dispatch.h_baseline.a.p/loops_utils.h'
+      [93/496] Generating
+      'numpy/_core/libloops_minmax.dispatch.h_AVX512_SKX.a.p/loops_utils.h'
+      [94/496] Generating
+      'numpy/_core/libloops_minmax.dispatch.h_baseline.a.p/loops.h'
+      [95/496] Generating
+      'numpy/_core/libloops_minmax.dispatch.h_AVX2.a.p/loops_utils.h'
+      [96/496] Generating
+      'numpy/_core/libloops_modulo.dispatch.h_baseline.a.p/loops_utils.h'
+      [97/496] Generating
+      'numpy/_core/libloops_minmax.dispatch.h_AVX512_SKX.a.p/loops.h'
+      [98/496] Generating
+      'numpy/_core/libloops_minmax.dispatch.h_AVX2.a.p/loops.h'
+      [99/496] Generating
+      'numpy/_core/libloops_trigonometric.dispatch.h_baseline.a.p/loops_utils.h'
+      [100/496] Generating
+      'numpy/_core/libloops_trigonometric.dispatch.h_baseline.a.p/loops_trigonometric.dispatch.c'
+      [101/496] Generating
+      'numpy/_core/libloops_modulo.dispatch.h_baseline.a.p/loops.h'
+      [102/496] Generating
+      'numpy/_core/libloops_trigonometric.dispatch.h_AVX512F.a.p/loops_utils.h'
+      [103/496] Generating
+      'numpy/_core/libloops_trigonometric.dispatch.h_AVX512F.a.p/loops_trigonometric.dispatch.c'
+      [104/496] Generating
+      'numpy/_core/libloops_minmax.dispatch.h_baseline.a.p/loops_minmax.dispatch.c'
+      [105/496] Generating
+      'numpy/_core/libloops_modulo.dispatch.h_baseline.a.p/loops_modulo.dispatch.c'
+      [106/496] Generating
+      'numpy/_core/libloops_trigonometric.dispatch.h_AVX512F.a.p/loops.h'
+      [107/496] Generating
+      'numpy/_core/libloops_trigonometric.dispatch.h_FMA3__AVX2.a.p/loops_utils.h'
+      [108/496] Generating
+      'numpy/_core/libloops_trigonometric.dispatch.h_FMA3__AVX2.a.p/loops_trigonometric.dispatch.c'
+      [109/496] Generating
+      'numpy/_core/libloops_umath_fp.dispatch.h_baseline.a.p/loops_utils.h'
+      [110/496] Generating
+      'numpy/_core/libloops_trigonometric.dispatch.h_baseline.a.p/loops.h'
+      [111/496] Generating
+      'numpy/_core/libloops_minmax.dispatch.h_AVX512_SKX.a.p/loops_minmax.dispatch.c'
+      [112/496] Generating
+      'numpy/_core/libloops_minmax.dispatch.h_AVX2.a.p/loops_minmax.dispatch.c'
+      [113/496] Generating
+      'numpy/_core/libloops_unary.dispatch.h_baseline.a.p/loops_utils.h'
+      [114/496] Generating
+      'numpy/_core/libloops_trigonometric.dispatch.h_FMA3__AVX2.a.p/loops.h'
+      [115/496] Generating
+      'numpy/_core/libloops_umath_fp.dispatch.h_baseline.a.p/loops.h'
+      [116/496] Generating
+      'numpy/_core/libloops_umath_fp.dispatch.h_AVX512_SKX.a.p/loops_utils.h'
+      [117/496] Generating
+      'numpy/_core/libloops_umath_fp.dispatch.h_AVX512_SKX.a.p/loops.h'
+      [118/496] Generating
+      'numpy/_core/libloops_umath_fp.dispatch.h_AVX512_SKX.a.p/loops_umath_fp.dispatch.c'
+      [119/496] Generating
+      'numpy/_core/libloops_umath_fp.dispatch.h_baseline.a.p/loops_umath_fp.dispatch.c'
+      [120/496] Generating
+      'numpy/_core/libloops_unary_fp.dispatch.h_SSE41.a.p/loops_utils.h'
+      [121/496] Generating
+      'numpy/_core/libloops_unary.dispatch.h_AVX2.a.p/loops_utils.h'
+      [122/496] Generating
+      'numpy/_core/libloops_unary.dispatch.h_AVX2.a.p/loops.h'
+      [123/496] Generating
+      'numpy/_core/libloops_unary.dispatch.h_baseline.a.p/loops.h'
+      [124/496] Generating
+      'numpy/_core/libloops_unary.dispatch.h_AVX512_SKX.a.p/loops_utils.h'
+      [125/496] Generating
+      'numpy/_core/libloops_unary_fp.dispatch.h_baseline.a.p/loops_utils.h'
+      [126/496] Generating
+      'numpy/_core/libloops_unary_fp_le.dispatch.h_baseline.a.p/loops_utils.h'
+      [127/496] Generating
+      'numpy/_core/libloops_unary.dispatch.h_AVX512_SKX.a.p/loops.h'
+      [128/496] Generating
+      'numpy/_core/libloops_unary_fp.dispatch.h_baseline.a.p/loops.h'
+      [129/496] Generating
+      'numpy/_core/libloops_unary_fp.dispatch.h_SSE41.a.p/loops.h'
+      [130/496] Generating
+      'numpy/_core/libloops_unary_fp_le.dispatch.h_baseline.a.p/loops.h'
+      [131/496] Generating
+      'numpy/_core/libloops_unary_fp_le.dispatch.h_baseline.a.p/loops_unary_fp_le.dispatch.c'
+      [132/496] Generating
+      'numpy/_core/libloops_unary_fp_le.dispatch.h_SSE41.a.p/loops_utils.h'
+      [133/496] Generating
+      'numpy/_core/libloops_unary.dispatch.h_AVX512_SKX.a.p/loops_unary.dispatch.c'
+      [134/496] Generating
+      'numpy/_core/libloops_unary.dispatch.h_baseline.a.p/loops_unary.dispatch.c'
+      [135/496] Generating
+      'numpy/_core/libloops_unary.dispatch.h_AVX2.a.p/loops_unary.dispatch.c'
+      [136/496] Generating
+      'numpy/_core/libloops_unary_fp.dispatch.h_SSE41.a.p/loops_unary_fp.dispatch.c'
+      [137/496] Generating
+      'numpy/_core/libloops_unary_fp_le.dispatch.h_SSE41.a.p/loops.h'
+      [138/496] Generating
+      'numpy/_core/libloops_unary_complex.dispatch.h_baseline.a.p/loops_utils.h'
+      [139/496] Generating
+      'numpy/_core/libloops_unary_complex.dispatch.h_baseline.a.p/loops_unary_complex.dispatch.c'
+      [140/496] Generating
+      'numpy/_core/libloops_unary_complex.dispatch.h_AVX512F.a.p/loops_unary_complex.dispatch.c'
+      [141/496] Generating
+      'numpy/_core/libloops_unary_fp.dispatch.h_baseline.a.p/loops_unary_fp.dispatch.c'
+      [142/496] Generating
+      'numpy/_core/libloops_unary_complex.dispatch.h_AVX512F.a.p/loops.h'
+      [143/496] Generating
+      'numpy/_core/libloops_unary_complex.dispatch.h_AVX512F.a.p/loops_utils.h'
+      [144/496] Generating
+      'numpy/_core/libloops_unary_complex.dispatch.h_baseline.a.p/loops.h'
+      [145/496] Generating
+      'numpy/_core/libloops_unary_complex.dispatch.h_FMA3__AVX2.a.p/loops_utils.h'
+      [146/496] Generating
+      'numpy/_core/libloops_autovec.dispatch.h_baseline.a.p/loops_utils.h'
+      [147/496] Generating
+      'numpy/_core/libloops_autovec.dispatch.h_baseline.a.p/loops_autovec.dispatch.c'
+      [148/496] Generating
+      'numpy/_core/libloops_autovec.dispatch.h_AVX2.a.p/loops_utils.h'
+      [149/496] Generating
+      'numpy/_core/libloops_unary_fp_le.dispatch.h_SSE41.a.p/loops_unary_fp_le.dispatch.c'
+      [150/496] Generating
+      'numpy/_core/libloops_unary_complex.dispatch.h_FMA3__AVX2.a.p/loops_unary_complex.dispatch.c'
+      [151/496] Generating
+      'numpy/_core/libloops_unary_complex.dispatch.h_FMA3__AVX2.a.p/loops.h'
+      [152/496] Generating
+      'numpy/_core/libloops_autovec.dispatch.h_AVX2.a.p/loops.h'
+      [153/496] Generating
+      'numpy/_core/libloops_autovec.dispatch.h_baseline.a.p/loops.h'
+      [154/496] Generating
+      'numpy/_core/lib_simd.dispatch.h_baseline.a.p/_simd_inc.h'
+      [155/496] Generating
+      'numpy/_core/lib_simd.dispatch.h_baseline.a.p/_simd_data.inc'
+      [156/496] Generating
+      'numpy/_core/lib_simd.dispatch.h_FMA3.a.p/_simd_data.inc'
+      [157/496] Generating
+      'numpy/_core/lib_simd.dispatch.h_AVX2.a.p/_simd_inc.h'
+      [158/496] Generating
+      'numpy/_core/lib_simd.dispatch.h_FMA3.a.p/_simd_inc.h'
+      [159/496] Generating
+      'numpy/_core/lib_simd.dispatch.h_SSE42.a.p/_simd_inc.h'
+      [160/496] Generating
+      'numpy/_core/lib_simd.dispatch.h_SSE42.a.p/_simd_data.inc'
+      [161/496] Generating
+      'numpy/_core/lib_simd.dispatch.h_AVX512F.a.p/_simd_inc.h'
+      [162/496] Generating
+      'numpy/_core/lib_simd.dispatch.h_FMA3__AVX2.a.p/_simd_data.inc'
+      [163/496] Generating
+      'numpy/_core/lib_simd.dispatch.h_AVX2.a.p/_simd_data.inc'
+      [164/496] Generating
+      'numpy/_core/libloops_autovec.dispatch.h_AVX2.a.p/loops_autovec.dispatch.c'
+      [165/496] Generating
+      'numpy/_core/lib_simd.dispatch.h_AVX512_SKX.a.p/_simd_data.inc'
+      [166/496] Generating
+      'numpy/_core/lib_simd.dispatch.h_AVX512F.a.p/_simd_data.inc'
+      [167/496] Generating
+      'numpy/_core/lib_simd.dispatch.h_FMA3__AVX2.a.p/_simd_inc.h'
+      [168/496] Generating
+      'numpy/_core/lib_simd.dispatch.h_AVX512_SKX.a.p/_simd_inc.h'
+      [169/496] Generating
+      'numpy/_core/lib_simd.dispatch.h_baseline.a.p/_simd.dispatch.c'
+      [170/496] Generating
+      'numpy/_core/lib_simd.dispatch.h_SSE42.a.p/_simd.dispatch.c'
+      [171/496] Generating
+      'numpy/_core/lib_simd.dispatch.h_FMA3.a.p/_simd.dispatch.c'
+      [172/496] Generating
+      'numpy/_core/lib_simd.dispatch.h_FMA3__AVX2.a.p/_simd.dispatch.c'
+      [173/496] Generating numpy/random/_common.pxd with a custom command
+      [174/496] Generating numpy/random/_bounded_integer_pxd with a custom
+      command
+      [175/496] Generating numpy/random/bit_generator.pxd with a custom
+      command
+      [176/496] Generating numpy/random/__init__.py with a custom command
+      [177/496] Generating numpy/random/c_distributions.pxd with a custom
+      command
+      [178/496] Generating numpy/random/_bounded_integer_pyx with a custom
+      command
+      [179/496] Generating
+      'numpy/_core/lib_simd.dispatch.h_AVX2.a.p/_simd.dispatch.c'
+      [180/496] Generating
+      'numpy/_core/lib_simd.dispatch.h_AVX512_SKX.a.p/_simd.dispatch.c'
+      [181/496] Generating
+      'numpy/_core/_multiarray_tests.cpython-311-x86_64-linux-gnu.so.p/templ_common.h'
+      [182/496] Generating numpy/_core/_umath_doc_generated with a custom
+      command
+      [183/496] Generating
+      'numpy/_core/lib_simd.dispatch.h_AVX512F.a.p/_simd.dispatch.c'
+      [184/496] Generating numpy/random/__init__.pxd with a custom command
+      [185/496] Generating numpy/random/_generator.pyx with a custom command
+      [186/496] Generating
+      'numpy/_core/_multiarray_tests.cpython-311-x86_64-linux-gnu.so.p/_multiarray_tests.c'
+      [187/496] Generating
+      'numpy/_core/_umath_tests.cpython-311-x86_64-linux-gnu.so.p/_umath_tests.c'
+      [188/496] Generating numpy/random/mtrand.pyx with a custom command
+      [189/496] Compiling C object
+      numpy/_core/lib_umath_tests.dispatch.h_baseline.a.p/src_umath__umath_tests.dispatch.c.o
+      [190/496] Compiling C object
+      numpy/_core/lib_umath_tests.dispatch.h_SSE41.a.p/src_umath__umath_tests.dispatch.c.o
+      [191/496] Compiling C object
+      numpy/_core/libnpymath.a.p/meson-generated_ieee754.c.o
+      [192/496] Compiling C object
+      numpy/_core/libnpymath.a.p/meson-generated_npy_math_complex.c.o
+      [193/496] Compiling C object
+      numpy/_core/libnpymath.a.p/src_npymath_npy_math.c.o
+      [194/496] Compiling C object
+      numpy/_core/lib_umath_tests.dispatch.h_AVX2.a.p/src_umath__umath_tests.dispatch.c.o
+      [195/496] Compiling C object
+      numpy/_core/libloops_exponent_log.dispatch.h_baseline.a.p/meson-generated_loops_exponent_log.dispatch.c.o
+      [196/496] Compiling C object
+      numpy/_core/libloops_arithmetic.dispatch.h_SSE41.a.p/meson-generated_loops_arithmetic.dispatch.c.o
+      [197/496] Compiling C object
+      numpy/_core/libloops_arithmetic.dispatch.h_baseline.a.p/meson-generated_loops_arithmetic.dispatch.c.o
+      [198/496] Compiling C object
+      numpy/_core/libargfunc.dispatch.h_SSE42.a.p/meson-generated_argfunc.dispatch.c.o
+      [199/496] Compiling C object
+      numpy/_core/libloops_hyperbolic.dispatch.h_baseline.a.p/meson-generated_loops_hyperbolic.dispatch.c.o
+      [200/496] Compiling C object
+      numpy/_core/libloops_arithmetic.dispatch.h_AVX512F.a.p/meson-generated_loops_arithmetic.dispatch.c.o
+      [201/496] Compiling C object
+      numpy/_core/libloops_arithmetic.dispatch.h_AVX2.a.p/meson-generated_loops_arithmetic.dispatch.c.o
+      [202/496] Compiling C++ object
+      numpy/_core/libnpymath.a.p/src_npymath_halffloat.cpp.o
+      [203/496] Compiling C object
+      numpy/_core/libloops_arithmetic.dispatch.h_AVX512_SKX.a.p/meson-generated_loops_arithmetic.dispatch.c.o
+      [204/496] Compiling C object
+      numpy/_core/libargfunc.dispatch.h_baseline.a.p/meson-generated_argfunc.dispatch.c.o
+      [205/496] Compiling C object
+      numpy/_core/libloops_exponent_log.dispatch.h_AVX512_SKX.a.p/meson-generated_loops_exponent_log.dispatch.c.o
+      [206/496] Compiling C object
+      numpy/_core/libloops_exponent_log.dispatch.h_AVX512F.a.p/meson-generated_loops_exponent_log.dispatch.c.o
+      [207/496] Compiling C object
+      numpy/_core/libargfunc.dispatch.h_AVX512_SKX.a.p/meson-generated_argfunc.dispatch.c.o
+      [208/496] Compiling C object
+      numpy/_core/libloops_hyperbolic.dispatch.h_AVX512_SKX.a.p/meson-generated_loops_hyperbolic.dispatch.c.o
+      [209/496] Compiling C object
+      numpy/_core/libargfunc.dispatch.h_AVX2.a.p/meson-generated_argfunc.dispatch.c.o
+      [210/496] Compiling C object
+      numpy/_core/libloops_arithm_fp.dispatch.h_baseline.a.p/meson-generated_loops_arithm_fp.dispatch.c.o
+      [211/496] Compiling C object
+      numpy/_core/libloops_logical.dispatch.h_baseline.a.p/meson-generated_loops_logical.dispatch.c.o
+      [212/496] Compiling C object
+      numpy/_core/libloops_exponent_log.dispatch.h_FMA3__AVX2.a.p/meson-generated_loops_exponent_log.dispatch.c.o
+      [213/496] Compiling C object
+      numpy/_core/libloops_hyperbolic.dispatch.h_FMA3__AVX2.a.p/meson-generated_loops_hyperbolic.dispatch.c.o
+      [214/496] Compiling C object
+      numpy/_core/libloops_trigonometric.dispatch.h_baseline.a.p/meson-generated_loops_trigonometric.dispatch.c.o
+      [215/496] Compiling C object
+      numpy/_core/libloops_logical.dispatch.h_AVX512_SKX.a.p/meson-generated_loops_logical.dispatch.c.o
+      [216/496] Compiling C object
+      numpy/_core/libloops_umath_fp.dispatch.h_baseline.a.p/meson-generated_loops_umath_fp.dispatch.c.o
+      [217/496] Compiling C object
+      numpy/_core/libloops_logical.dispatch.h_AVX2.a.p/meson-generated_loops_logical.dispatch.c.o
+      [218/496] Compiling C object
+      numpy/_core/libloops_modulo.dispatch.h_baseline.a.p/meson-generated_loops_modulo.dispatch.c.o
+      [219/496] Compiling C object
+      numpy/_core/libloops_trigonometric.dispatch.h_FMA3__AVX2.a.p/meson-generated_loops_trigonometric.dispatch.c.o
+      [220/496] Compiling C object
+      numpy/_core/libloops_trigonometric.dispatch.h_AVX512F.a.p/meson-generated_loops_trigonometric.dispatch.c.o
+      [221/496] Compiling C++ object
+      numpy/_core/libsimd_qsort_16bit.dispatch.h_AVX512_ICL.a.p/src_npysort_simd_qsort_16bit.dispatch.cpp.o
+      [222/496] Compiling C object
+      numpy/_core/libloops_unary_complex.dispatch.h_baseline.a.p/meson-generated_loops_unary_complex.dispatch.c.o
+      [223/496] Compiling C object
+      numpy/_core/libloops_arithm_fp.dispatch.h_FMA3__AVX2.a.p/meson-generated_loops_arithm_fp.dispatch.c.o
+      [224/496] Compiling C object
+      numpy/_core/libloops_unary.dispatch.h_baseline.a.p/meson-generated_loops_unary.dispatch.c.o
+      [225/496] Generating
+      'numpy/_core/_multiarray_umath.cpython-311-x86_64-linux-gnu.so.p/arraytypes.h'
+      [226/496] Compiling C object
+      numpy/_core/libloops_unary_complex.dispatch.h_FMA3__AVX2.a.p/meson-generated_loops_unary_complex.dispatch.c.o
+      [227/496] Generating
+      'numpy/_core/_multiarray_umath.cpython-311-x86_64-linux-gnu.so.p/npy_sort.h'
+      [228/496] Generating
+      'numpy/_core/_multiarray_umath.cpython-311-x86_64-linux-gnu.so.p/einsum.c'
+      [229/496] Compiling C object
+      numpy/_core/libloops_unary.dispatch.h_AVX2.a.p/meson-generated_loops_unary.dispatch.c.o
+      [230/496] Generating
+      'numpy/_core/_multiarray_umath.cpython-311-x86_64-linux-gnu.so.p/arraytypes.c'
+      [231/496] Compiling C object
+      numpy/_core/libloops_unary_complex.dispatch.h_AVX512F.a.p/meson-generated_loops_unary_complex.dispatch.c.o
+      [232/496] Generating
+      'numpy/_core/_multiarray_umath.cpython-311-x86_64-linux-gnu.so.p/nditer_templ.c'
+      [233/496] Generating
+      'numpy/_core/_multiarray_umath.cpython-311-x86_64-linux-gnu.so.p/templ_common.h'
+      [234/496] Generating
+      'numpy/_core/_multiarray_umath.cpython-311-x86_64-linux-gnu.so.p/scalartypes.c'
+      [235/496] Generating
+      'numpy/_core/_multiarray_umath.cpython-311-x86_64-linux-gnu.so.p/loops.h'
+      [236/496] Compiling C object
+      numpy/_core/libloops_unary.dispatch.h_AVX512_SKX.a.p/meson-generated_loops_unary.dispatch.c.o
+      [237/496] Generating
+      'numpy/_core/_multiarray_umath.cpython-311-x86_64-linux-gnu.so.p/loops_utils.h'
+      [238/496] Generating
+      'numpy/_core/_multiarray_umath.cpython-311-x86_64-linux-gnu.so.p/loops.c'
+      [239/496] Generating
+      'numpy/_core/_multiarray_umath.cpython-311-x86_64-linux-gnu.so.p/funcs.inc'
+      [240/496] Generating
+      'numpy/_core/_multiarray_umath.cpython-311-x86_64-linux-gnu.so.p/matmul.c'
+      [241/496] Compiling C object
+      numpy/_core/libloops_unary_fp_le.dispatch.h_SSE41.a.p/meson-generated_loops_unary_fp_le.dispatch.c.o
+      [242/496] Generating
+      'numpy/_core/_multiarray_umath.cpython-311-x86_64-linux-gnu.so.p/matmul.h'
+      [243/496] Compiling C object
+      numpy/_core/libloops_unary_fp.dispatch.h_SSE41.a.p/meson-generated_loops_unary_fp.dispatch.c.o
+      [244/496] Compiling C object
+      numpy/_core/libloops_unary_fp_le.dispatch.h_baseline.a.p/meson-generated_loops_unary_fp_le.dispatch.c.o
+      [245/496] Generating
+      'numpy/_core/_multiarray_umath.cpython-311-x86_64-linux-gnu.so.p/scalarmath.c'
+      [246/496] Generating
+      'numpy/_core/_multiarray_umath.cpython-311-x86_64-linux-gnu.so.p/einsum_sumprod.c'
+      [247/496] Compiling C object
+      numpy/random/libnpyrandom.a.p/src_distributions_logfactorial.c.o
+      [248/496] Generating
+      'numpy/_core/_multiarray_umath.cpython-311-x86_64-linux-gnu.so.p/lowlevel_strided_loops.c'
+      [249/496] Compiling C object
+      numpy/_core/libloops_umath_fp.dispatch.h_AVX512_SKX.a.p/meson-generated_loops_umath_fp.dispatch.c.o
+      [250/496] Compiling C object
+      numpy/_core/libloops_unary_fp.dispatch.h_baseline.a.p/meson-generated_loops_unary_fp.dispatch.c.o
+      [251/496] Compiling C object
+      numpy/random/libnpyrandom.a.p/src_distributions_random_mvhg_count.c.o
+      [252/496] Compiling C object
+      numpy/random/libnpyrandom.a.p/src_distributions_random_mvhg_marginals.c.o
+      [253/496] Compiling C object
+      numpy/random/libnpyrandom.a.p/src_distributions_random_hypergeometric.c.o
+      [254/496] Compiling C object
+      numpy/random/libnpyrandom.a.p/src_distributions_distributions.c.o
+      [255/496] Compiling C object
+      numpy/_core/libloops_comparison.dispatch.h_baseline.a.p/meson-generated_loops_comparison.dispatch.c.o
+      [256/496] Compiling C object
+      numpy/_core/libloops_comparison.dispatch.h_SSE42.a.p/meson-generated_loops_comparison.dispatch.c.o
+      [257/496] Compiling C object
+      numpy/_core/libloops_minmax.dispatch.h_baseline.a.p/meson-generated_loops_minmax.dispatch.c.o
+      [258/496] Compiling C object
+      numpy/_core/libloops_comparison.dispatch.h_AVX2.a.p/meson-generated_loops_comparison.dispatch.c.o
+      [259/496] Compiling Cython source /testbed/numpy/random/_mt19937.pyx
+      [260/496] Compiling C object
+      numpy/_core/libloops_minmax.dispatch.h_AVX512_SKX.a.p/meson-generated_loops_minmax.dispatch.c.o
+      [261/496] Linking static target numpy/_core/libnpymath.a
+      [262/496] Compiling Cython source numpy/random/_bounded_integers.pyx
+      [263/496] Compiling C object
+      numpy/_core/libloops_minmax.dispatch.h_AVX2.a.p/meson-generated_loops_minmax.dispatch.c.o
+      [264/496] Compiling Cython source /testbed/numpy/random/_philox.pyx
+      [265/496] Compiling Cython source /testbed/numpy/random/_sfc64.pyx
+      [266/496] Linking static target numpy/_core/lib_umath_tests_mtargets.a
+      [267/496] Compiling Cython source /testbed/numpy/random/_pcg64.pyx
+      [268/496] Compiling C object
+      numpy/_core/_multiarray_tests.cpython-311-x86_64-linux-gnu.so.p/src_common_npy_hashtable.c.o
+      [269/496] Compiling C object
+      numpy/_core/_multiarray_tests.cpython-311-x86_64-linux-gnu.so.p/src_common_npy_argparse.c.o
+      [270/496] Compiling Cython source /testbed/numpy/random/_common.pyx
+      [271/496] Compiling C object
+      numpy/_core/libloops_comparison.dispatch.h_AVX512F.a.p/meson-generated_loops_comparison.dispatch.c.o
+      [272/496] Compiling C object
+      numpy/_core/_multiarray_tests.cpython-311-x86_64-linux-gnu.so.p/src_common_mem_overlap.c.o
+      [273/496] Compiling C object
+      numpy/_core/_umath_tests.cpython-311-x86_64-linux-gnu.so.p/src_common_npy_cpu_features.c.o
+      [274/496] Compiling C object
+      numpy/_core/_struct_ufunc_tests.cpython-311-x86_64-linux-gnu.so.p/src_umath__struct_ufunc_tests.c.o
+      [275/496] Compiling C object
+      numpy/_core/_operand_flag_tests.cpython-311-x86_64-linux-gnu.so.p/src_umath__operand_flag_tests.c.o
+      [276/496] Compiling C object
+      numpy/_core/_umath_tests.cpython-311-x86_64-linux-gnu.so.p/meson-generated__umath_tests.c.o
+      [277/496] Compiling C object
+      numpy/_core/_multiarray_umath.cpython-311-x86_64-linux-gnu.so.p/meson-generated_einsum.c.o
+      [278/496] Compiling Cython source /testbed/numpy/random/bit_generator.pyx
+      [279/496] Compiling C object
+      numpy/_core/_multiarray_tests.cpython-311-x86_64-linux-gnu.so.p/meson-generated__multiarray_tests.c.o
+      [280/496] Compiling C++ object
+      numpy/_core/libsimd_qsort.dispatch.h_AVX512_SKX.a.p/src_npysort_simd_qsort.dispatch.cpp.o
+      [281/496] Compiling Cython source numpy/random/_generator.pyx
+      FAILED: [code=1]
+      numpy/random/_generator.cpython-311-x86_64-linux-gnu.so.p/numpy/random/_generator.pyx.c
+      cython -M --fast-fail -3 numpy/random/_generator.pyx -o
+      numpy/random/_generator.cpython-311-x86_64-linux-gnu.so.p/numpy/random/_generator.pyx.c
+
+      Error compiling Cython file:
+      ------------------------------------------------------------
+      ...
+                      np.issubdtype(cov.dtype, np.complexfloating)):
+                  raise TypeError("mean and cov must not be complex")
+
+              if size is None:
+                  shape = []
+              elif isinstance(size, (int, long, np.integer)):
+                                          ^
+      ------------------------------------------------------------
+
+      numpy/random/_generator.pyx:3760:36: undeclared name not builtin: long
+      [282/496] Compiling C object
+      numpy/_core/libloops_comparison.dispatch.h_AVX512_SKX.a.p/meson-generated_loops_comparison.dispatch.c.o
+      [283/496] Compiling C object
+      numpy/_core/_rational_tests.cpython-311-x86_64-linux-gnu.so.p/src_umath__rational_tests.c.o
+      [284/496] Compiling Cython source numpy/random/mtrand.pyx
+      [285/496] Compiling C object
+      numpy/_core/_multiarray_umath.cpython-311-x86_64-linux-gnu.so.p/src_multiarray_abstractdtypes.c.o
+      [286/496] Compiling C object
+      numpy/_core/_multiarray_umath.cpython-311-x86_64-linux-gnu.so.p/meson-generated_nditer_templ.c.o
+      [287/496] Compiling C object
+      numpy/_core/_multiarray_umath.cpython-311-x86_64-linux-gnu.so.p/meson-generated_matmul.c.o
+      [288/496] Compiling C object
+      numpy/_core/_multiarray_umath.cpython-311-x86_64-linux-gnu.so.p/meson-generated_scalartypes.c.o
+      [289/496] Compiling C object
+      numpy/_core/_multiarray_umath.cpython-311-x86_64-linux-gnu.so.p/meson-generated_einsum_sumprod.c.o
+      [290/496] Compiling C object
+      numpy/_core/_multiarray_umath.cpython-311-x86_64-linux-gnu.so.p/meson-generated_loops.c.o
+      [291/496] Compiling C object
+      numpy/_core/lib_simd.dispatch.h_FMA3.a.p/meson-generated__simd.dispatch.c.o
+      [292/496] Compiling C object
+      numpy/_core/libloops_autovec.dispatch.h_baseline.a.p/meson-generated_loops_autovec.dispatch.c.o
+      [293/496] Compiling C object
+      numpy/_core/lib_simd.dispatch.h_SSE42.a.p/meson-generated__simd.dispatch.c.o
+      [294/496] Compiling C object
+      numpy/_core/lib_simd.dispatch.h_baseline.a.p/meson-generated__simd.dispatch.c.o
+      [295/496] Compiling C object
+      numpy/_core/lib_simd.dispatch.h_AVX512F.a.p/meson-generated__simd.dispatch.c.o
+      [296/496] Compiling C object
+      numpy/_core/lib_simd.dispatch.h_FMA3__AVX2.a.p/meson-generated__simd.dispatch.c.o
+      [297/496] Compiling C object
+      numpy/_core/_multiarray_umath.cpython-311-x86_64-linux-gnu.so.p/meson-generated_scalarmath.c.o
+      [298/496] Compiling C object
+      numpy/_core/lib_simd.dispatch.h_AVX2.a.p/meson-generated__simd.dispatch.c.o
+      [299/496] Compiling C object
+      numpy/_core/lib_simd.dispatch.h_AVX512_SKX.a.p/meson-generated__simd.dispatch.c.o
+      [300/496] Compiling C object
+      numpy/_core/_multiarray_umath.cpython-311-x86_64-linux-gnu.so.p/meson-generated_arraytypes.c.o
+      [301/496] Compiling C object
+      numpy/_core/libloops_autovec.dispatch.h_AVX2.a.p/meson-generated_loops_autovec.dispatch.c.o
+      [302/496] Compiling C object
+      numpy/_core/_multiarray_umath.cpython-311-x86_64-linux-gnu.so.p/meson-generated_lowlevel_strided_loops.c.o
+      ninja: build stopped: subcommand failed.
+
+Resolved 1 package in 3ms
+Prepared 1 package in 40.31s
+Installed 1 package in 22ms
+ + numpy==2.0.0.dev0 (from file:///testbed)
+Resolved 7 packages in 147ms
+Prepared 5 packages in 700ms
+Installed 7 packages in 328ms
+ + certifi==2025.8.3
+ + charset-normalizer==3.4.3
+ + dill==0.4.0
+ + idna==3.10
+ + pillow==11.3.0
+ + requests==2.32.5
+ + urllib3==2.5.0
+Name: numpy
+Version: 2.0.0.dev0
+Location: /testbed/.venv/lib/python3.11/site-packages
+Requires:
+Required-by:
+>>>>> Init Succeeded
+Running performance test after patch...
+Running test /gso_test_0.py 5 times...
+  Iteration 1/5
+  Iteration 2/5
+  Iteration 3/5
+  Iteration 4/5
+  Iteration 5/5
+>>>>> Tests Passed
+Running test /gso_test_1.py 5 times...
+  Iteration 1/5
+  Iteration 2/5
+  Iteration 3/5
+  Iteration 4/5
+  Iteration 5/5
+>>>>> Tests Passed
+Running test /gso_test_2.py 5 times...
+  Iteration 1/5
+  Iteration 2/5
+  Iteration 3/5
+  Iteration 4/5
+  Iteration 5/5
+>>>>> Tests Passed
+Running test /gso_test_3.py 5 times...
+  Iteration 1/5
+  Iteration 2/5
+  Iteration 3/5
+  Iteration 4/5
+  Iteration 5/5
+>>>>> Tests Passed
+Running test /gso_test_4.py 5 times...
+  Iteration 1/5
+  Iteration 2/5
+  Iteration 3/5
+  Iteration 4/5
+  Iteration 5/5
+>>>>> Tests Passed
+Running test /gso_test_5.py 5 times...
+  Iteration 1/5
+  Iteration 2/5
+  Iteration 3/5
+  Iteration 4/5
+  Iteration 5/5
+>>>>> Tests Passed
+Running test /gso_test_6.py 5 times...
+  Iteration 1/5
+  Iteration 2/5
+  Iteration 3/5
+  Iteration 4/5
+  Iteration 5/5
+>>>>> Tests Passed
+Running test /gso_test_7.py 5 times...
+  Iteration 1/5
+  Iteration 2/5
+  Iteration 3/5
+  Iteration 4/5
+  Iteration 5/5
+>>>>> Tests Passed
+Running test /gso_test_8.py 5 times...
+  Iteration 1/5
+  Iteration 2/5
+  Iteration 3/5
+  Iteration 4/5
+  Iteration 5/5
+>>>>> Tests Passed
+Running test /gso_test_9.py 5 times...
+  Iteration 1/5
+  Iteration 2/5
+  Iteration 3/5
+  Iteration 4/5
+  Iteration 5/5
+>>>>> Tests Passed
+Running test /gso_test_10.py 5 times...
+  Iteration 1/5
+  Iteration 2/5
+  Iteration 3/5
+  Iteration 4/5
+  Iteration 5/5
+>>>>> Tests Passed
+Running test /gso_test_11.py 5 times...
+  Iteration 1/5
+  Iteration 2/5
+  Iteration 3/5
+  Iteration 4/5
+  Iteration 5/5
+>>>>> Tests Passed
+Running test /gso_test_12.py 5 times...
+  Iteration 1/5
+  Iteration 2/5
+  Iteration 3/5
+  Iteration 4/5
+  Iteration 5/5
+>>>>> Tests Passed
+Running test /gso_test_13.py 5 times...
+  Iteration 1/5
+  Iteration 2/5
+  Iteration 3/5
+  Iteration 4/5
+  Iteration 5/5
+>>>>> Tests Passed
+Running test /gso_test_14.py 5 times...
+  Iteration 1/5
+  Iteration 2/5
+  Iteration 3/5
+  Iteration 4/5
+  Iteration 5/5
+>>>>> Tests Passed
+Running test /gso_test_15.py 5 times...
+  Iteration 1/5
+  Iteration 2/5
+  Iteration 3/5
+  Iteration 4/5
+  Iteration 5/5
+>>>>> Tests Passed
+Running test /gso_test_16.py 5 times...
+  Iteration 1/5
+  Iteration 2/5
+  Iteration 3/5
+  Iteration 4/5
+  Iteration 5/5
+>>>>> Tests Passed
+Running test /gso_test_17.py 5 times...
+  Iteration 1/5
+  Iteration 2/5
+  Iteration 3/5
+  Iteration 4/5
+  Iteration 5/5
+>>>>> Tests Passed
+>>>>> Start Base Output
+>>>>> Test 0
+Execution time: 0.060399s
+Execution time: 0.044232s
+Execution time: 0.040855s
+Execution time: 0.041354s
+Execution time: 0.049855s
+>>>>> Test 1
+Execution time: 0.018182s
+Execution time: 0.018553s
+Execution time: 0.019116s
+Execution time: 0.016683s
+Execution time: 0.016511s
+Execution time: 0.017134s
+Execution time: 0.019353s
+Execution time: 0.018268s
+Execution time: 0.016088s
+Execution time: 0.016035s
+>>>>> Test 2
+Execution time: 0.114110s
+Execution time: 0.113522s
+Execution time: 0.103229s
+Execution time: 0.105718s
+Execution time: 0.109355s
+Execution time: 0.101871s
+Execution time: 0.097619s
+Execution time: 0.102673s
+Execution time: 0.118156s
+Execution time: 0.103423s
+>>>>> Test 3
+Execution time: 0.046025s
+Execution time: 0.048034s
+Execution time: 0.044926s
+Execution time: 0.046611s
+Execution time: 0.048103s
+>>>>> Test 4
+Execution time: 0.238631s
+Execution time: 0.196271s
+Execution time: 0.189506s
+Execution time: 0.199562s
+Execution time: 0.207909s
+Execution time: 0.196062s
+Execution time: 0.224227s
+Execution time: 0.202615s
+Execution time: 0.191196s
+Execution time: 0.192368s
+>>>>> Test 5
+Execution time: 0.046040s
+Execution time: 0.043500s
+Execution time: 0.049105s
+Execution time: 0.042362s
+Execution time: 0.046373s
+Execution time: 0.045094s
+Execution time: 0.046417s
+Execution time: 0.043305s
+Execution time: 0.052359s
+Execution time: 0.042849s
+>>>>> Test 6
+Execution time: 0.086054s
+Execution time: 0.074480s
+Execution time: 0.088329s
+Execution time: 0.076138s
+Execution time: 0.080954s
+Execution time: 0.080822s
+Execution time: 0.083104s
+Execution time: 0.075075s
+Execution time: 0.080562s
+Execution time: 0.075084s
+>>>>> Test 7
+Execution time: 0.020033s
+Execution time: 0.017635s
+Execution time: 0.028451s
+Execution time: 0.018747s
+Execution time: 0.026422s
+Execution time: 0.018019s
+Execution time: 0.026377s
+Execution time: 0.018972s
+Execution time: 0.028242s
+Execution time: 0.019927s
+>>>>> Test 8
+Execution time: 0.098425s
+Execution time: 0.087538s
+Execution time: 0.079159s
+Execution time: 0.085588s
+Execution time: 0.080164s
+Execution time: 0.084642s
+Execution time: 0.081640s
+Execution time: 0.087752s
+Execution time: 0.104912s
+Execution time: 0.089543s
+>>>>> Test 9
+Execution time: 0.089227s
+Execution time: 0.090634s
+Execution time: 0.087672s
+Execution time: 0.088065s
+Execution time: 0.094846s
+>>>>> Test 10
+Execution time: 0.035830s
+Execution time: 0.019477s
+Execution time: 0.028310s
+Execution time: 0.017740s
+Execution time: 0.029975s
+Execution time: 0.018093s
+Execution time: 0.026204s
+Execution time: 0.019102s
+Execution time: 0.031643s
+Execution time: 0.017874s
+>>>>> Test 11
+Execution time: 0.379417s
+Execution time: 0.382257s
+Execution time: 0.344712s
+Execution time: 0.350958s
+Execution time: 0.337579s
+>>>>> Test 12
+Execution time: 0.043491s
+Execution time: 0.044092s
+Execution time: 0.041365s
+Execution time: 0.043614s
+Execution time: 0.043569s
+>>>>> Test 13
+Execution time: 0.036625s
+Execution time: 0.033681s
+Execution time: 0.035603s
+Execution time: 0.032508s
+Execution time: 0.033652s
+>>>>> Test 14
+Execution time: 0.011224s
+Execution time: 0.007445s
+Execution time: 0.008616s
+Execution time: 0.007925s
+Execution time: 0.013461s
+Execution time: 0.007512s
+Execution time: 0.008467s
+Execution time: 0.007974s
+Execution time: 0.008934s
+Execution time: 0.008254s
+>>>>> Test 15
+Execution time: 0.056664s
+Execution time: 0.061366s
+Execution time: 0.059531s
+Execution time: 0.061779s
+Execution time: 0.060160s
+Execution time: 0.061656s
+Execution time: 0.077111s
+Execution time: 0.063060s
+Execution time: 0.063941s
+Execution time: 0.064524s
+>>>>> Test 16
+Execution time: 0.005952s
+Execution time: 0.005784s
+Execution time: 0.003991s
+Execution time: 0.005256s
+Execution time: 0.011568s
+>>>>> Test 17
+Execution time: 0.051959s
+Execution time: 0.044020s
+Execution time: 0.043543s
+Execution time: 0.041851s
+Execution time: 0.044655s
+Execution time: 0.044946s
+Execution time: 0.043001s
+Execution time: 0.044199s
+Execution time: 0.050847s
+Execution time: 0.044730s
+>>>>> End Base Output
+>>>>> Start Patch Output
+>>>>> Test 0
+Execution time: 0.058814s
+Execution time: 0.052588s
+Execution time: 0.042954s
+Execution time: 0.039411s
+Execution time: 0.043520s
+>>>>> Test 1
+Execution time: 0.017412s
+Execution time: 0.018444s
+Execution time: 0.020704s
+Execution time: 0.016993s
+Execution time: 0.018201s
+Execution time: 0.017803s
+Execution time: 0.020181s
+Execution time: 0.017863s
+Execution time: 0.018803s
+Execution time: 0.018005s
+>>>>> Test 2
+Execution time: 0.129199s
+Execution time: 0.104641s
+Execution time: 0.099533s
+Execution time: 0.106889s
+Execution time: 0.097872s
+Execution time: 0.111461s
+Execution time: 0.101010s
+Execution time: 0.105289s
+Execution time: 0.110947s
+Execution time: 0.104158s
+>>>>> Test 3
+Execution time: 0.043476s
+Execution time: 0.045879s
+Execution time: 0.045303s
+Execution time: 0.050166s
+Execution time: 0.046685s
+>>>>> Test 4
+Execution time: 0.246820s
+Execution time: 0.191656s
+Execution time: 0.190794s
+Execution time: 0.179469s
+Execution time: 0.230572s
+Execution time: 0.191098s
+Execution time: 0.195320s
+Execution time: 0.191165s
+Execution time: 0.190146s
+Execution time: 0.209040s
+>>>>> Test 5
+Execution time: 0.045644s
+Execution time: 0.034739s
+Execution time: 0.042116s
+Execution time: 0.035630s
+Execution time: 0.043070s
+Execution time: 0.033466s
+Execution time: 0.045198s
+Execution time: 0.032518s
+Execution time: 0.045267s
+Execution time: 0.033340s
+>>>>> Test 6
+Execution time: 0.076084s
+Execution time: 0.078487s
+Execution time: 0.091611s
+Execution time: 0.080621s
+Execution time: 0.080620s
+Execution time: 0.074669s
+Execution time: 0.086841s
+Execution time: 0.075827s
+Execution time: 0.078081s
+Execution time: 0.076326s
+>>>>> Test 7
+Execution time: 0.022163s
+Execution time: 0.020825s
+Execution time: 0.022009s
+Execution time: 0.021355s
+Execution time: 0.025047s
+Execution time: 0.018561s
+Execution time: 0.035594s
+Execution time: 0.021725s
+Execution time: 0.020748s
+Execution time: 0.019386s
+>>>>> Test 8
+Execution time: 0.103576s
+Execution time: 0.088364s
+Execution time: 0.081270s
+Execution time: 0.079501s
+Execution time: 0.096347s
+Execution time: 0.097653s
+Execution time: 0.101102s
+Execution time: 0.099941s
+Execution time: 0.096350s
+Execution time: 0.089926s
+>>>>> Test 9
+Execution time: 0.097502s
+Execution time: 0.098171s
+Execution time: 0.098534s
+Execution time: 0.098426s
+Execution time: 0.092847s
+>>>>> Test 10
+Execution time: 0.029605s
+Execution time: 0.020299s
+Execution time: 0.026209s
+Execution time: 0.022264s
+Execution time: 0.022130s
+Execution time: 0.018622s
+Execution time: 0.025435s
+Execution time: 0.019175s
+Execution time: 0.027024s
+Execution time: 0.017930s
+>>>>> Test 11
+Execution time: 0.381338s
+Execution time: 0.348548s
+Execution time: 0.325084s
+Execution time: 0.369854s
+Execution time: 0.353091s
+>>>>> Test 12
+Execution time: 0.040091s
+Execution time: 0.048240s
+Execution time: 0.042846s
+Execution time: 0.045748s
+Execution time: 0.045126s
+>>>>> Test 13
+Execution time: 0.033478s
+Execution time: 0.036269s
+Execution time: 0.034214s
+Execution time: 0.030549s
+Execution time: 0.035785s
+>>>>> Test 14
+Execution time: 0.011237s
+Execution time: 0.007489s
+Execution time: 0.010244s
+Execution time: 0.008099s
+Execution time: 0.010471s
+Execution time: 0.007573s
+Execution time: 0.012724s
+Execution time: 0.009993s
+Execution time: 0.012773s
+Execution time: 0.007734s
+>>>>> Test 15
+Execution time: 0.065656s
+Execution time: 0.055188s
+Execution time: 0.056926s
+Execution time: 0.062955s
+Execution time: 0.080147s
+Execution time: 0.058709s
+Execution time: 0.063873s
+Execution time: 0.061484s
+Execution time: 0.056380s
+Execution time: 0.055823s
+>>>>> Test 16
+Execution time: 0.012347s
+Execution time: 0.005114s
+Execution time: 0.011659s
+Execution time: 0.005263s
+Execution time: 0.005099s
+>>>>> Test 17
+Execution time: 0.050654s
+Execution time: 0.040471s
+Execution time: 0.044946s
+Execution time: 0.045355s
+Execution time: 0.044812s
+Execution time: 0.046037s
+Execution time: 0.053553s
+Execution time: 0.045547s
+Execution time: 0.043288s
+Execution time: 0.041188s
+>>>>> End Patch Output
+From https://github.com/numpy/numpy
+ * [new branch]            main                -> origin/main
+ * [new branch]            maintenance/1.0.3.x -> origin/maintenance/1.0.3.x
+ * [new branch]            maintenance/1.1.x   -> origin/maintenance/1.1.x
+ * [new branch]            maintenance/1.10.x  -> origin/maintenance/1.10.x
+ * [new branch]            maintenance/1.11.x  -> origin/maintenance/1.11.x
+ * [new branch]            maintenance/1.12.x  -> origin/maintenance/1.12.x
+ * [new branch]            maintenance/1.13.x  -> origin/maintenance/1.13.x
+ * [new branch]            maintenance/1.14.x  -> origin/maintenance/1.14.x
+ * [new branch]            maintenance/1.15.x  -> origin/maintenance/1.15.x
+ * [new branch]            maintenance/1.16.x  -> origin/maintenance/1.16.x
+ * [new branch]            maintenance/1.17.x  -> origin/maintenance/1.17.x
+ * [new branch]            maintenance/1.18.x  -> origin/maintenance/1.18.x
+ * [new branch]            maintenance/1.19.x  -> origin/maintenance/1.19.x
+ * [new branch]            maintenance/1.2.x   -> origin/maintenance/1.2.x
+ * [new branch]            maintenance/1.20.x  -> origin/maintenance/1.20.x
+ * [new branch]            maintenance/1.21.x  -> origin/maintenance/1.21.x
+ * [new branch]            maintenance/1.22.x  -> origin/maintenance/1.22.x
+ * [new branch]            maintenance/1.23.x  -> origin/maintenance/1.23.x
+ * [new branch]            maintenance/1.24.x  -> origin/maintenance/1.24.x
+ * [new branch]            maintenance/1.25.x  -> origin/maintenance/1.25.x
+ * [new branch]            maintenance/1.26.x  -> origin/maintenance/1.26.x
+ * [new branch]            maintenance/1.3.x   -> origin/maintenance/1.3.x
+ * [new branch]            maintenance/1.4.x   -> origin/maintenance/1.4.x
+ * [new branch]            maintenance/1.5.x   -> origin/maintenance/1.5.x
+ * [new branch]            maintenance/1.6.x   -> origin/maintenance/1.6.x
+ * [new branch]            maintenance/1.7.x   -> origin/maintenance/1.7.x
+ * [new branch]            maintenance/1.8.x   -> origin/maintenance/1.8.x
+ * [new branch]            maintenance/1.9.x   -> origin/maintenance/1.9.x
+ * [new branch]            maintenance/2.0.x   -> origin/maintenance/2.0.x
+ * [new branch]            maintenance/2.1.x   -> origin/maintenance/2.1.x
+ * [new branch]            maintenance/2.2.x   -> origin/maintenance/2.2.x
+ * [new branch]            maintenance/2.3.x   -> origin/maintenance/2.3.x
+ * [new tag]               v2.3.0              -> v2.3.0
+ * [new tag]               v2.3.0rc1           -> v2.3.0rc1
+ * [new tag]               v2.3.1              -> v2.3.1
+ * [new tag]               v2.3.2              -> v2.3.2
+Fetching submodule numpy/_core/src/umath/svml
+From https://github.com/numpy/SVML
+   32bf2a9..3a713b1  main       -> origin/main
+Fetching submodule vendored-meson/meson
+From https://github.com/numpy/meson
+   f754c4258..e72c71719  main-numpymeson -> origin/main-numpymeson
+Removing .url_cache/
+Removing .venv/
+Removing base_0.txt
+Removing base_1.txt
+Removing base_10.txt
+Removing base_11.txt
+Removing base_12.txt
+Removing base_13.txt
+Removing base_14.txt
+Removing base_15.txt
+Removing base_16.txt
+Removing base_17.txt
+Removing base_2.txt
+Removing base_3.txt
+Removing base_4.txt
+Removing base_5.txt
+Removing base_6.txt
+Removing base_7.txt
+Removing base_8.txt
+Removing base_9.txt
+Removing gso_0_result.json
+Removing gso_10_result.json
+Removing gso_11_array_equal_ref.json
+Removing gso_12_result.json
+Removing gso_13_result.json
+Removing gso_14_result.json
+Removing gso_15_result.json
+Removing gso_16_result.json
+Removing gso_17_result.json
+Removing gso_1_result.json
+Removing gso_2_result.json
+Removing gso_3_array_equal_ref.json
+Removing gso_4_result.json
+Removing gso_5_result.json
+Removing gso_6_result.json
+Removing gso_7_result.json
+Removing gso_8_result.json
+Removing gso_9_result.json
+Removing numpy/_core/code_generators/__pycache__/
+Removing numpy/_core/numeric.py.orig
+Removing numpy/distutils/__pycache__/
+Removing pyproject.toml.orig
+Removing pyproject.toml.rej
+Removing result_0.txt
+Removing result_1.txt
+Removing result_10.txt
+Removing result_11.txt
+Removing result_12.txt
+Removing result_13.txt
+Removing result_14.txt
+Removing result_15.txt
+Removing result_16.txt
+Removing result_17.txt
+Removing result_2.txt
+Removing result_3.txt
+Removing result_4.txt
+Removing result_5.txt
+Removing result_6.txt
+Removing result_7.txt
+Removing result_8.txt
+Removing result_9.txt
+HEAD is now at 388b918665 Merge pull request #29564 from jorenham/typing/py312-TypeAliasType
+Checking out commit...
+Note: switching to '7ff7ec797ecacf8ede55bdc5374c16bb11b8946c'.
+
+You are in 'detached HEAD' state. You can look around, make experimental
+changes and commit them, and you can discard any commits you make in this
+state without impacting any branches by switching back to a branch.
+
+If you want to create a new branch to retain commits you create, you may
+do so (now or later) by using -c with the switch command. Example:
+
+  git switch -c <new-branch-name>
+
+Or undo this operation with:
+
+  git switch -
+
+Turn off this advice by setting config variable advice.detachedHead to false
+
+HEAD is now at 7ff7ec797e ENH: optimisation of array_equal (#24663)
+Installing repo...
+Using CPython 3.11.5 interpreter at: /opt/miniconda3/bin/python3.11
+Creating virtual environment at: .venv
+/testbed/.venv/bin/python
+Python 3.11.5
+Resolved 1 package in 3ms
+  × Failed to build `numpy @ file:///testbed`
+  ╰─▶ Build backend failed to build wheel through `build_wheel` (exit status:
+      1)
+
+      [stdout]
+      + /root/.cache/uv/builds-v0/.tmpkZ19ZC/bin/python
+      /testbed/vendored-meson/meson/meson.py
+      setup /testbed /testbed/.mesonpy-_vuqd2_z
+      -Dbuildtype=release -Db_ndebug=if-release -Db_vscrt=md
+      --native-file=/testbed/.mesonpy-_vuqd2_z/meson-python-native-file.ini
+      The Meson build system
+      Version: 1.2.99
+      Source dir: /testbed
+      Build dir: /testbed/.mesonpy-_vuqd2_z
+      Build type: native build
+      Project name: NumPy
+      Project version: 2.0.0.dev0+git20231107.7ff7ec7
+      C compiler for the host machine: cc (gcc 11.4.0 "cc (Ubuntu
+      11.4.0-1ubuntu1~22.04) 11.4.0")
+      C linker for the host machine: cc ld.bfd 2.38
+      C++ compiler for the host machine: c++ (gcc 11.4.0 "c++ (Ubuntu
+      11.4.0-1ubuntu1~22.04) 11.4.0")
+      C++ linker for the host machine: c++ ld.bfd 2.38
+      Cython compiler for the host machine: cython (cython 3.1.3)
+      Host machine cpu family: x86_64
+      Host machine cpu: x86_64
+      Program python found: YES
+      (/root/.cache/uv/builds-v0/.tmpkZ19ZC/bin/python)
+      Found pkg-config: /usr/bin/pkg-config (0.29.2)
+      Run-time dependency python found: YES 3.11
+      Has header "Python.h" with dependency python-3.11: YES
+      Compiler for C supports arguments -fno-strict-aliasing: YES
+      Test features "SSE SSE2 SSE3" : Supported
+      Test features "SSSE3" : Supported
+      Test features "SSE41" : Supported
+      Test features "POPCNT" : Supported
+      Test features "SSE42" : Supported
+      Test features "AVX" : Supported
+      Test features "F16C" : Supported
+      Test features "FMA3" : Supported
+      Test features "AVX2" : Supported
+      Test features "AVX512F" : Supported
+      Test features "AVX512CD" : Supported
+      Test features "AVX512_KNL" : Supported
+      Test features "AVX512_KNM" : Supported
+      Test features "AVX512_SKX" : Supported
+      Test features "AVX512_CLX" : Supported
+      Test features "AVX512_CNL" : Supported
+      Test features "AVX512_ICL" : Supported
+      Test features "AVX512_SPR" : Unsupported due to Arguments "-msse,
+      -msse2, -msse3, -mssse3, -msse4.1, -mpopcnt, -msse4.2, -mavx, -mf16c,
+      -mfma, -mavx2, -mno-mmx, -mavx512f, -mavx512cd, -mavx512vl, -mavx512bw,
+      -mavx512dq, -mavx512vnni, -mavx512ifma, -mavx512vbmi, -mavx512vbmi2,
+      -mavx512bitalg, -mavx512vpopcntdq, -mavx512fp16" are not supported
+      Configuring npy_cpu_dispatch_config.h using configuration
+      Message:
+      CPU Optimization Options
+        baseline:
+          Requested : min
+          Enabled   : SSE SSE2 SSE3
+        dispatch:
+          Requested : max -xop -fma4
+          Enabled   : SSSE3 SSE41 POPCNT SSE42 AVX F16C FMA3 AVX2 AVX512F
+      AVX512CD AVX512_KNL AVX512_KNM AVX512_SKX AVX512_CLX AVX512_CNL
+      AVX512_ICL
+
+      Library m found: YES
+      Run-time dependency scipy-openblas found: NO (tried pkgconfig)
+      Run-time dependency mkl found: NO (tried pkgconfig and system)
+      Run-time dependency mkl found: NO (tried pkgconfig and system)
+      Run-time dependency accelerate found: NO (tried system)
+      Run-time dependency openblas found: YES 0.3.20
+      Message: BLAS symbol suffix:
+      Run-time dependency mkl found: NO (tried pkgconfig and system)
+      Run-time dependency accelerate found: NO (tried system)
+      Run-time dependency openblas found: YES 0.3.20
+      Program _build_utils/process_src_template.py found:
+      YES (/root/.cache/uv/builds-v0/.tmpkZ19ZC/bin/python
+      /testbed/numpy/_build_utils/process_src_template.py)
+      Program _build_utils/tempita.py found: YES
+      (/root/.cache/uv/builds-v0/.tmpkZ19ZC/bin/python
+      /testbed/numpy/_build_utils/tempita.py)
+      Configuring __config__.py using configuration
+      Checking for size of "short" : 2
+      Checking for size of "int" : 4
+      Checking for size of "long" : 8
+      Checking for size of "long long" : 8
+      Checking for size of "float" : 4
+      Checking for size of "double" : 8
+      Checking for size of "long double" : 16
+      Checking for size of "off_t" : 8
+      Checking for size of "Py_intptr_t" with dependency python-3.11: 8
+      Checking for size of "PY_LONG_LONG" with dependency python-3.11: 8
+      Has header "complex.h" : YES
+      Checking for type "complex float" : YES
+      Checking for size of "complex float" : 8
+      Checking for type "complex double" : YES
+      Checking for size of "complex double" : 16
+      Checking for type "complex long double" : YES
+      Checking for size of "complex long double" : 32
+      Checking for function "sin" with dependency -lm: YES
+      Checking for function "cos" with dependency -lm: YES
+      Checking for function "tan" with dependency -lm: YES
+      Checking for function "sinh" with dependency -lm: YES
+      Checking for function "cosh" with dependency -lm: YES
+      Checking for function "tanh" with dependency -lm: YES
+      Checking for function "fabs" with dependency -lm: YES
+      Checking for function "floor" with dependency -lm: YES
+      Checking for function "ceil" with dependency -lm: YES
+      Checking for function "sqrt" with dependency -lm: YES
+      Checking for function "log10" with dependency -lm: YES
+      Checking for function "log" with dependency -lm: YES
+      Checking for function "exp" with dependency -lm: YES
+      Checking for function "asin" with dependency -lm: YES
+      Checking for function "acos" with dependency -lm: YES
+      Checking for function "atan" with dependency -lm: YES
+      Checking for function "fmod" with dependency -lm: YES
+      Checking for function "modf" with dependency -lm: YES
+      Checking for function "frexp" with dependency -lm: YES
+      Checking for function "ldexp" with dependency -lm: YES
+      Checking for function "expm1" with dependency -lm: YES
+      Checking for function "log1p" with dependency -lm: YES
+      Checking for function "acosh" with dependency -lm: YES
+      Checking for function "asinh" with dependency -lm: YES
+      Checking for function "atanh" with dependency -lm: YES
+      Checking for function "rint" with dependency -lm: YES
+      Checking for function "trunc" with dependency -lm: YES
+      Checking for function "exp2" with dependency -lm: YES
+      Checking for function "copysign" with dependency -lm: YES
+      Checking for function "nextafter" with dependency -lm: YES
+      Checking for function "cbrt" with dependency -lm: YES
+      Checking for function "log2" with dependency -lm: YES
+      Checking for function "pow" with dependency -lm: YES
+      Checking for function "hypot" with dependency -lm: YES
+      Checking for function "atan2" with dependency -lm: YES
+      Checking for function "csin" with dependency -lm: YES
+      Checking for function "csinh" with dependency -lm: YES
+      Checking for function "ccos" with dependency -lm: YES
+      Checking for function "ccosh" with dependency -lm: YES
+      Checking for function "ctan" with dependency -lm: YES
+      Checking for function "ctanh" with dependency -lm: YES
+      Checking for function "creal" with dependency -lm: YES
+      Checking for function "cimag" with dependency -lm: YES
+      Checking for function "conj" with dependency -lm: YES
+      Checking for function "strtoll" : YES
+      Checking for function "strtoull" : YES
+      Checking for function "cabs" with dependency -lm: YES
+      Checking for function "cabsf" with dependency -lm: YES
+      Checking for function "cabsl" with dependency -lm: YES
+      Checking for function "cacos" with dependency -lm: YES
+      Checking for function "cacosf" with dependency -lm: YES
+      Checking for function "cacosl" with dependency -lm: YES
+      Checking for function "cacosh" with dependency -lm: YES
+      Checking for function "cacoshf" with dependency -lm: YES
+      Checking for function "cacoshl" with dependency -lm: YES
+      Checking for function "carg" with dependency -lm: YES
+      Checking for function "cargf" with dependency -lm: YES
+      Checking for function "cargl" with dependency -lm: YES
+      Checking for function "casin" with dependency -lm: YES
+      Checking for function "casinf" with dependency -lm: YES
+      Checking for function "casinl" with dependency -lm: YES
+      Checking for function "casinh" with dependency -lm: YES
+      Checking for function "casinhf" with dependency -lm: YES
+      Checking for function "casinhl" with dependency -lm: YES
+      Checking for function "catan" with dependency -lm: YES
+      Checking for function "catanf" with dependency -lm: YES
+      Checking for function "catanl" with dependency -lm: YES
+      Checking for function "catanh" with dependency -lm: YES
+      Checking for function "catanhf" with dependency -lm: YES
+      Checking for function "catanhl" with dependency -lm: YES
+      Checking for function "cexp" with dependency -lm: YES
+      Checking for function "cexpf" with dependency -lm: YES
+      Checking for function "cexpl" with dependency -lm: YES
+      Checking for function "clog" with dependency -lm: YES
+      Checking for function "clogf" with dependency -lm: YES
+      Checking for function "clogl" with dependency -lm: YES
+      Checking for function "cpow" with dependency -lm: YES
+      Checking for function "cpowf" with dependency -lm: YES
+      Checking for function "cpowl" with dependency -lm: YES
+      Checking for function "csqrt" with dependency -lm: YES
+      Checking for function "csqrtf" with dependency -lm: YES
+      Checking for function "csqrtl" with dependency -lm: YES
+      Checking for function "csin" with dependency -lm: YES (cached)
+      Checking for function "csinf" with dependency -lm: YES
+      Checking for function "csinl" with dependency -lm: YES
+      Checking for function "csinh" with dependency -lm: YES (cached)
+      Checking for function "csinhf" with dependency -lm: YES
+      Checking for function "csinhl" with dependency -lm: YES
+      Checking for function "ccos" with dependency -lm: YES (cached)
+      Checking for function "ccosf" with dependency -lm: YES
+      Checking for function "ccosl" with dependency -lm: YES
+      Checking for function "ccosh" with dependency -lm: YES (cached)
+      Checking for function "ccoshf" with dependency -lm: YES
+      Checking for function "ccoshl" with dependency -lm: YES
+      Checking for function "ctan" with dependency -lm: YES (cached)
+      Checking for function "ctanf" with dependency -lm: YES
+      Checking for function "ctanl" with dependency -lm: YES
+      Checking for function "ctanh" with dependency -lm: YES (cached)
+      Checking for function "ctanhf" with dependency -lm: YES
+      Checking for function "ctanhl" with dependency -lm: YES
+      Checking for function "isfinite" with dependency -lm: YES
+      Header "Python.h" has symbol "isfinite" with dependency python-3.11: YES
+      Checking for function "isinf" with dependency -lm: YES
+      Header "Python.h" has symbol "isinf" with dependency python-3.11: YES
+      Checking for function "isnan" with dependency -lm: YES
+      Header "Python.h" has symbol "isnan" with dependency python-3.11: YES
+      Checking for function "signbit" with dependency -lm: YES
+      Header "Python.h" has symbol "signbit" with dependency python-3.11: YES
+      Checking for function "fallocate" : YES
+      Header "Python.h" has symbol "HAVE_FTELLO" with dependency python-3.11:
+      YES
+      Header "Python.h" has symbol "HAVE_FSEEKO" with dependency python-3.11:
+      YES
+      Checking for function "backtrace" : YES
+      Checking for function "madvise" : YES
+      Has header "features.h" : YES
+      Has header "xlocale.h" : NO
+      Has header "dlfcn.h" : YES
+      Has header "execinfo.h" : YES
+      Has header "libunwind.h" : NO
+      Has header "sys/mman.h" : YES
+      Checking for function "strtold_l" : YES
+      Compiler for C supports arguments -O3: YES
+      Has header "endian.h" : YES
+      Has header "sys/endian.h" : NO
+      Header "inttypes.h" has symbol "PRIdPTR" : YES
+      Compiler for C supports function attribute visibility:hidden: YES
+      Configuring config.h using configuration
+      Configuring _numpyconfig.h using configuration
+      Configuring npymath.ini using configuration
+      Configuring mlib.ini using configuration
+      Generating multi-targets for "_umath_tests.dispatch.h"
+        Enabled targets: AVX2, SSE41, baseline
+      Generating multi-targets for "argfunc.dispatch.h"
+        Enabled targets: AVX512_SKX, AVX2, SSE42, baseline
+      Generating multi-targets for "simd_qsort.dispatch.h"
+        Enabled targets: AVX512_SKX
+      Generating multi-targets for "simd_qsort_16bit.dispatch.h"
+        Enabled targets: AVX512_ICL
+      Generating multi-targets for "loops_arithm_fp.dispatch.h"
+        Enabled targets: FMA3__AVX2, baseline
+      Generating multi-targets for "loops_arithmetic.dispatch.h"
+        Enabled targets: AVX512_SKX, AVX512F, AVX2, SSE41, baseline
+      Generating multi-targets for "loops_comparison.dispatch.h"
+        Enabled targets: AVX512_SKX, AVX512F, AVX2, SSE42, baseline
+      Generating multi-targets for "loops_exponent_log.dispatch.h"
+        Enabled targets: AVX512_SKX, AVX512F, FMA3__AVX2, baseline
+      Generating multi-targets for "loops_hyperbolic.dispatch.h"
+        Enabled targets: AVX512_SKX, FMA3__AVX2, baseline
+      Generating multi-targets for "loops_logical.dispatch.h"
+        Enabled targets: AVX512_SKX, AVX2, baseline
+      Generating multi-targets for "loops_minmax.dispatch.h"
+        Enabled targets: AVX512_SKX, AVX2, baseline
+      Generating multi-targets for "loops_modulo.dispatch.h"
+        Enabled targets: baseline
+      Generating multi-targets for "loops_trigonometric.dispatch.h"
+        Enabled targets: AVX512F, FMA3__AVX2, baseline
+      Generating multi-targets for "loops_umath_fp.dispatch.h"
+        Enabled targets: AVX512_SKX, baseline
+      Generating multi-targets for "loops_unary.dispatch.h"
+        Enabled targets: AVX512_SKX, AVX2, baseline
+      Generating multi-targets for "loops_unary_fp.dispatch.h"
+        Enabled targets: SSE41, baseline
+      Generating multi-targets for "loops_unary_fp_le.dispatch.h"
+        Enabled targets: SSE41, baseline
+      Generating multi-targets for "loops_unary_complex.dispatch.h"
+        Enabled targets: AVX512F, FMA3__AVX2, baseline
+      Generating multi-targets for "loops_autovec.dispatch.h"
+        Enabled targets: AVX2, baseline
+      Generating multi-targets for "_simd.dispatch.h"
+        Enabled targets: SSE42, AVX2, FMA3, FMA3__AVX2, AVX512F, AVX512_SKX,
+      baseline
+      Build targets in project: 101
+
+      NumPy 2.0.0.dev0+git20231107.7ff7ec7
+
+        User defined options
+          Native files: /testbed/.mesonpy-_vuqd2_z/meson-python-native-file.ini
+          buildtype   : release
+          b_ndebug    : if-release
+          b_vscrt     : md
+
+      Found ninja-1.13.0.git.kitware.jobserver-pipe-1 at
+      /root/.cache/uv/builds-v0/.tmpkZ19ZC/bin/ninja
+      + /root/.cache/uv/builds-v0/.tmpkZ19ZC/bin/ninja
+      [1/496] Generating numpy/_core/npy_math_internal.h with a custom command
+      [2/496] Generating 'numpy/_core/libnpymath.a.p/ieee754.c'
+      [3/496] Generating
+      'numpy/_core/libargfunc.dispatch.h_baseline.a.p/arraytypes.h'
+      [4/496] Generating
+      'numpy/_core/libargfunc.dispatch.h_baseline.a.p/npy_sort.h'
+      [5/496] Generating
+      'numpy/_core/libargfunc.dispatch.h_AVX512_SKX.a.p/arraytypes.h'
+      [6/496] Generating
+      'numpy/_core/libargfunc.dispatch.h_SSE42.a.p/npy_sort.h'
+      [7/496] Generating numpy/__init__.py with a custom command
+      [8/496] Generating numpy/__init__.cython-30.pxd with a custom command
+      [9/496] Generating 'numpy/_core/libnpymath.a.p/npy_math_complex.c'
+      [10/496] Generating
+      'numpy/_core/libargfunc.dispatch.h_baseline.a.p/argfunc.dispatch.c'
+      [11/496] Generating
+      'numpy/_core/libargfunc.dispatch.h_AVX512_SKX.a.p/npy_sort.h'
+      [12/496] Generating
+      'numpy/_core/libargfunc.dispatch.h_AVX512_SKX.a.p/argfunc.dispatch.c'
+      [13/496] Generating
+      'numpy/_core/libargfunc.dispatch.h_AVX2.a.p/arraytypes.h'
+      [14/496] Generating
+      'numpy/_core/libargfunc.dispatch.h_AVX2.a.p/npy_sort.h'
+      [15/496] Generating
+      'numpy/_core/libargfunc.dispatch.h_AVX2.a.p/argfunc.dispatch.c'
+      [16/496] Generating
+      'numpy/_core/libargfunc.dispatch.h_SSE42.a.p/arraytypes.h'
+      [17/496] Generating numpy/_core/__umath_generated with a custom command
+      [18/496] Generating numpy/__init__.pxd with a custom command
+      [19/496] Generating
+      'numpy/_core/libsimd_qsort.dispatch.h_AVX512_SKX.a.p/arraytypes.h'
+      [20/496] Generating
+      'numpy/_core/libloops_arithm_fp.dispatch.h_baseline.a.p/loops_utils.h'
+      [21/496] Generating
+      'numpy/_core/libargfunc.dispatch.h_SSE42.a.p/argfunc.dispatch.c'
+      [22/496] Generating
+      'numpy/_core/libsimd_qsort.dispatch.h_AVX512_SKX.a.p/npy_sort.h'
+      [23/496] Generating
+      'numpy/_core/libsimd_qsort_16bit.dispatch.h_AVX512_ICL.a.p/arraytypes.h'
+      [24/496] Generating
+      'numpy/_core/libsimd_qsort_16bit.dispatch.h_AVX512_ICL.a.p/npy_sort.h'
+      [25/496] Generating
+      'numpy/_core/libloops_arithm_fp.dispatch.h_baseline.a.p/loops_arithm_fp.dispatch.c'
+      [26/496] Generating
+      'numpy/_core/libloops_arithmetic.dispatch.h_baseline.a.p/loops_arithmetic.dispatch.c'
+      [27/496] Generating
+      'numpy/_core/libloops_arithmetic.dispatch.h_AVX512_SKX.a.p/loops_utils.h'
+      [28/496] Generating
+      'numpy/_core/libloops_arithmetic.dispatch.h_AVX512_SKX.a.p/loops_arithmetic.dispatch.c'
+      [29/496] Generating
+      'numpy/_core/libloops_arithm_fp.dispatch.h_FMA3__AVX2.a.p/loops_utils.h'
+      [30/496] Generating
+      'numpy/_core/libloops_arithmetic.dispatch.h_baseline.a.p/loops_utils.h'
+      [31/496] Generating
+      'numpy/_core/libloops_arithmetic.dispatch.h_AVX512_SKX.a.p/loops.h'
+      [32/496] Generating
+      'numpy/_core/libloops_arithm_fp.dispatch.h_baseline.a.p/loops.h'
+      [33/496] Generating
+      'numpy/_core/libloops_arithm_fp.dispatch.h_FMA3__AVX2.a.p/loops_arithm_fp.dispatch.c'
+      [34/496] Generating
+      'numpy/_core/libloops_arithmetic.dispatch.h_AVX512F.a.p/loops_utils.h'
+      [35/496] Generating
+      'numpy/_core/libloops_arithmetic.dispatch.h_baseline.a.p/loops.h'
+      [36/496] Generating
+      'numpy/_core/libloops_arithmetic.dispatch.h_AVX2.a.p/loops_arithmetic.dispatch.c'
+      [37/496] Generating
+      'numpy/_core/libloops_arithm_fp.dispatch.h_FMA3__AVX2.a.p/loops.h'
+      [38/496] Generating
+      'numpy/_core/libloops_arithmetic.dispatch.h_AVX512F.a.p/loops.h'
+      [39/496] Generating
+      'numpy/_core/libloops_arithmetic.dispatch.h_AVX512F.a.p/loops_arithmetic.dispatch.c'
+      [40/496] Generating
+      'numpy/_core/libloops_arithmetic.dispatch.h_AVX2.a.p/loops.h'
+      [41/496] Generating
+      'numpy/_core/libloops_arithmetic.dispatch.h_AVX2.a.p/loops_utils.h'
+      [42/496] Generating
+      'numpy/_core/libloops_arithmetic.dispatch.h_SSE41.a.p/loops_utils.h'
+      [43/496] Generating
+      'numpy/_core/libloops_arithmetic.dispatch.h_SSE41.a.p/loops.h'
+      [44/496] Generating
+      'numpy/_core/libloops_arithmetic.dispatch.h_SSE41.a.p/loops_arithmetic.dispatch.c'
+      [45/496] Generating
+      'numpy/_core/libloops_comparison.dispatch.h_AVX512_SKX.a.p/loops_utils.h'
+      [46/496] Generating
+      'numpy/_core/libloops_comparison.dispatch.h_baseline.a.p/loops.h'
+      [47/496] Generating
+      'numpy/_core/libloops_comparison.dispatch.h_AVX512F.a.p/loops_utils.h'
+      [48/496] Generating
+      'numpy/_core/libloops_comparison.dispatch.h_AVX512_SKX.a.p/loops.h'
+      [49/496] Generating
+      'numpy/_core/libloops_comparison.dispatch.h_baseline.a.p/loops_utils.h'
+      [50/496] Generating
+      'numpy/_core/libloops_comparison.dispatch.h_AVX512F.a.p/loops.h'
+      [51/496] Generating
+      'numpy/_core/libloops_comparison.dispatch.h_AVX2.a.p/loops_utils.h'
+      [52/496] Generating
+      'numpy/_core/libloops_comparison.dispatch.h_SSE42.a.p/loops_utils.h'
+      [53/496] Generating
+      'numpy/_core/libloops_comparison.dispatch.h_baseline.a.p/loops_comparison.dispatch.c'
+      [54/496] Generating
+      'numpy/_core/libloops_comparison.dispatch.h_AVX512F.a.p/loops_comparison.dispatch.c'
+      [55/496] Generating
+      'numpy/_core/libloops_exponent_log.dispatch.h_baseline.a.p/loops_utils.h'
+      [56/496] Generating numpy/_core/__ufunc_api with a custom command
+      [57/496] Generating
+      'numpy/_core/libloops_comparison.dispatch.h_AVX512_SKX.a.p/loops_comparison.dispatch.c'
+      [58/496] Generating
+      'numpy/_core/libloops_comparison.dispatch.h_AVX2.a.p/loops.h'
+      [59/496] Generating
+      'numpy/_core/libloops_comparison.dispatch.h_AVX2.a.p/loops_comparison.dispatch.c'
+      [60/496] Generating
+      'numpy/_core/libloops_comparison.dispatch.h_SSE42.a.p/loops.h'
+      [61/496] Generating
+      'numpy/_core/libloops_exponent_log.dispatch.h_baseline.a.p/loops.h'
+      [62/496] Generating
+      'numpy/_core/libloops_exponent_log.dispatch.h_baseline.a.p/loops_exponent_log.dispatch.c'
+      [63/496] Generating
+      'numpy/_core/libloops_exponent_log.dispatch.h_AVX512F.a.p/loops_utils.h'
+      [64/496] Generating
+      'numpy/_core/libloops_exponent_log.dispatch.h_FMA3__AVX2.a.p/loops_exponent_log.dispatch.c'
+      [65/496] Generating
+      'numpy/_core/libloops_comparison.dispatch.h_SSE42.a.p/loops_comparison.dispatch.c'
+      [66/496] Generating
+      'numpy/_core/libloops_exponent_log.dispatch.h_FMA3__AVX2.a.p/loops_utils.h'
+      [67/496] Generating
+      'numpy/_core/libloops_exponent_log.dispatch.h_AVX512_SKX.a.p/loops_exponent_log.dispatch.c'
+      [68/496] Generating
+      'numpy/_core/libloops_exponent_log.dispatch.h_FMA3__AVX2.a.p/loops.h'
+      [69/496] Generating
+      'numpy/_core/libloops_exponent_log.dispatch.h_AVX512F.a.p/loops_exponent_log.dispatch.c'
+      [70/496] Generating
+      'numpy/_core/libloops_hyperbolic.dispatch.h_baseline.a.p/loops.h'
+      [71/496] Generating
+      'numpy/_core/libloops_hyperbolic.dispatch.h_baseline.a.p/loops_hyperbolic.dispatch.c'
+      [72/496] Generating
+      'numpy/_core/libloops_exponent_log.dispatch.h_AVX512F.a.p/loops.h'
+      [73/496] Generating
+      'numpy/_core/libloops_exponent_log.dispatch.h_AVX512_SKX.a.p/loops_utils.h'
+      [74/496] Generating
+      'numpy/_core/libloops_hyperbolic.dispatch.h_FMA3__AVX2.a.p/loops_hyperbolic.dispatch.c'
+      [75/496] Generating
+      'numpy/_core/libloops_hyperbolic.dispatch.h_AVX512_SKX.a.p/loops_hyperbolic.dispatch.c'
+      [76/496] Generating
+      'numpy/_core/libloops_logical.dispatch.h_baseline.a.p/loops_utils.h'
+      [77/496] Generating
+      'numpy/_core/libloops_hyperbolic.dispatch.h_baseline.a.p/loops_utils.h'
+      [78/496] Generating
+      'numpy/_core/libloops_hyperbolic.dispatch.h_AVX512_SKX.a.p/loops_utils.h'
+      [79/496] Generating
+      'numpy/_core/libloops_hyperbolic.dispatch.h_FMA3__AVX2.a.p/loops_utils.h'
+      [80/496] Generating
+      'numpy/_core/libloops_logical.dispatch.h_AVX512_SKX.a.p/loops_utils.h'
+      [81/496] Generating
+      'numpy/_core/libloops_exponent_log.dispatch.h_AVX512_SKX.a.p/loops.h'
+      [82/496] Generating
+      'numpy/_core/libloops_logical.dispatch.h_baseline.a.p/loops_logical.dispatch.c'
+      [83/496] Generating
+      'numpy/_core/libloops_logical.dispatch.h_AVX512_SKX.a.p/loops_logical.dispatch.c'
+      [84/496] Generating
+      'numpy/_core/libloops_minmax.dispatch.h_baseline.a.p/loops_utils.h'
+      [85/496] Generating
+      'numpy/_core/libloops_logical.dispatch.h_AVX2.a.p/loops.h'
+      [86/496] Generating
+      'numpy/_core/libloops_hyperbolic.dispatch.h_FMA3__AVX2.a.p/loops.h'
+      [87/496] Generating
+      'numpy/_core/libloops_hyperbolic.dispatch.h_AVX512_SKX.a.p/loops.h'
+      [88/496] Generating
+      'numpy/_core/libloops_logical.dispatch.h_baseline.a.p/loops.h'
+      [89/496] Generating
+      'numpy/_core/libloops_logical.dispatch.h_AVX512_SKX.a.p/loops.h'
+      [90/496] Generating
+      'numpy/_core/libloops_logical.dispatch.h_AVX2.a.p/loops_logical.dispatch.c'
+      [91/496] Generating
+      'numpy/_core/libloops_minmax.dispatch.h_baseline.a.p/loops.h'
+      [92/496] Generating
+      'numpy/_core/libloops_minmax.dispatch.h_AVX512_SKX.a.p/loops_utils.h'
+      [93/496] Generating
+      'numpy/_core/libloops_minmax.dispatch.h_AVX2.a.p/loops.h'
+      [94/496] Generating
+      'numpy/_core/libloops_modulo.dispatch.h_baseline.a.p/loops_utils.h'
+      [95/496] Generating
+      'numpy/_core/libloops_trigonometric.dispatch.h_baseline.a.p/loops_utils.h'
+      [96/496] Generating
+      'numpy/_core/libloops_logical.dispatch.h_AVX2.a.p/loops_utils.h'
+      [97/496] Generating
+      'numpy/_core/libloops_trigonometric.dispatch.h_baseline.a.p/loops_trigonometric.dispatch.c'
+      [98/496] Generating
+      'numpy/_core/libloops_minmax.dispatch.h_AVX2.a.p/loops_utils.h'
+      [99/496] Generating
+      'numpy/_core/libloops_modulo.dispatch.h_baseline.a.p/loops_modulo.dispatch.c'
+      [100/496] Generating
+      'numpy/_core/libloops_modulo.dispatch.h_baseline.a.p/loops.h'
+      [101/496] Generating numpy/_core/__multiarray_api with a custom command
+      [102/496] Generating
+      'numpy/_core/libloops_trigonometric.dispatch.h_AVX512F.a.p/loops_trigonometric.dispatch.c'
+      [103/496] Generating
+      'numpy/_core/libloops_minmax.dispatch.h_AVX512_SKX.a.p/loops_minmax.dispatch.c'
+      [104/496] Generating
+      'numpy/_core/libloops_trigonometric.dispatch.h_FMA3__AVX2.a.p/loops_utils.h'
+      [105/496] Generating
+      'numpy/_core/libloops_trigonometric.dispatch.h_AVX512F.a.p/loops.h'
+      [106/496] Generating
+      'numpy/_core/libloops_trigonometric.dispatch.h_baseline.a.p/loops.h'
+      [107/496] Generating
+      'numpy/_core/libloops_minmax.dispatch.h_AVX512_SKX.a.p/loops.h'
+      [108/496] Generating
+      'numpy/_core/libloops_unary.dispatch.h_baseline.a.p/loops_utils.h'
+      [109/496] Generating
+      'numpy/_core/libloops_trigonometric.dispatch.h_AVX512F.a.p/loops_utils.h'
+      [110/496] Generating
+      'numpy/_core/libloops_minmax.dispatch.h_AVX2.a.p/loops_minmax.dispatch.c'
+      [111/496] Generating
+      'numpy/_core/libloops_umath_fp.dispatch.h_baseline.a.p/loops_utils.h'
+      [112/496] Generating
+      'numpy/_core/libloops_umath_fp.dispatch.h_baseline.a.p/loops_umath_fp.dispatch.c'
+      [113/496] Generating
+      'numpy/_core/libloops_unary.dispatch.h_AVX512_SKX.a.p/loops_utils.h'
+      [114/496] Generating
+      'numpy/_core/libloops_trigonometric.dispatch.h_FMA3__AVX2.a.p/loops.h'
+      [115/496] Generating
+      'numpy/_core/libloops_trigonometric.dispatch.h_FMA3__AVX2.a.p/loops_trigonometric.dispatch.c'
+      [116/496] Generating
+      'numpy/_core/libloops_umath_fp.dispatch.h_baseline.a.p/loops.h'
+      [117/496] Generating
+      'numpy/_core/libloops_umath_fp.dispatch.h_AVX512_SKX.a.p/loops_utils.h'
+      [118/496] Generating
+      'numpy/_core/libloops_unary.dispatch.h_baseline.a.p/loops.h'
+      [119/496] Generating
+      'numpy/_core/libloops_minmax.dispatch.h_baseline.a.p/loops_minmax.dispatch.c'
+      [120/496] Generating
+      'numpy/_core/libloops_unary.dispatch.h_AVX512_SKX.a.p/loops.h'
+      [121/496] Generating
+      'numpy/_core/libloops_unary.dispatch.h_AVX2.a.p/loops_utils.h'
+      [122/496] Generating
+      'numpy/_core/libloops_umath_fp.dispatch.h_AVX512_SKX.a.p/loops.h'
+      [123/496] Generating
+      'numpy/_core/libloops_umath_fp.dispatch.h_AVX512_SKX.a.p/loops_umath_fp.dispatch.c'
+      [124/496] Generating
+      'numpy/_core/libloops_unary.dispatch.h_baseline.a.p/loops_unary.dispatch.c'
+      [125/496] Generating
+      'numpy/_core/libloops_unary.dispatch.h_AVX2.a.p/loops.h'
+      [126/496] Generating
+      'numpy/_core/libloops_unary_fp.dispatch.h_baseline.a.p/loops_utils.h'
+      [127/496] Generating
+      'numpy/_core/libloops_unary.dispatch.h_AVX512_SKX.a.p/loops_unary.dispatch.c'
+      [128/496] Generating
+      'numpy/_core/libloops_unary_fp.dispatch.h_baseline.a.p/loops.h'
+      [129/496] Generating
+      'numpy/_core/libloops_unary_fp.dispatch.h_SSE41.a.p/loops_utils.h'
+      [130/496] Generating
+      'numpy/_core/libloops_unary.dispatch.h_AVX2.a.p/loops_unary.dispatch.c'
+      [131/496] Generating
+      'numpy/_core/libloops_unary_complex.dispatch.h_baseline.a.p/loops_unary_complex.dispatch.c'
+      [132/496] Generating
+      'numpy/_core/libloops_unary_fp_le.dispatch.h_SSE41.a.p/loops_utils.h'
+      [133/496] Generating
+      'numpy/_core/libloops_unary_fp_le.dispatch.h_baseline.a.p/loops_unary_fp_le.dispatch.c'
+      [134/496] Generating
+      'numpy/_core/libloops_unary_fp.dispatch.h_baseline.a.p/loops_unary_fp.dispatch.c'
+      [135/496] Generating
+      'numpy/_core/libloops_unary_fp_le.dispatch.h_baseline.a.p/loops_utils.h'
+      [136/496] Generating
+      'numpy/_core/libloops_unary_fp.dispatch.h_SSE41.a.p/loops.h'
+      [137/496] Generating
+      'numpy/_core/libloops_unary_fp_le.dispatch.h_SSE41.a.p/loops.h'
+      [138/496] Generating
+      'numpy/_core/libloops_unary_fp_le.dispatch.h_SSE41.a.p/loops_unary_fp_le.dispatch.c'
+      [139/496] Generating
+      'numpy/_core/libloops_unary_fp_le.dispatch.h_baseline.a.p/loops.h'
+      [140/496] Generating
+      'numpy/_core/libloops_unary_complex.dispatch.h_FMA3__AVX2.a.p/loops_utils.h'
+      [141/496] Generating
+      'numpy/_core/libloops_unary_complex.dispatch.h_baseline.a.p/loops.h'
+      [142/496] Generating
+      'numpy/_core/libloops_unary_complex.dispatch.h_baseline.a.p/loops_utils.h'
+      [143/496] Generating
+      'numpy/_core/libloops_unary_complex.dispatch.h_AVX512F.a.p/loops_unary_complex.dispatch.c'
+      [144/496] Generating
+      'numpy/_core/libloops_unary_complex.dispatch.h_AVX512F.a.p/loops_utils.h'
+      [145/496] Generating
+      'numpy/_core/libloops_unary_complex.dispatch.h_FMA3__AVX2.a.p/loops_unary_complex.dispatch.c'
+      [146/496] Generating
+      'numpy/_core/libloops_autovec.dispatch.h_baseline.a.p/loops_utils.h'
+      [147/496] Generating
+      'numpy/_core/libloops_autovec.dispatch.h_AVX2.a.p/loops_utils.h'
+      [148/496] Generating
+      'numpy/_core/libloops_unary_complex.dispatch.h_AVX512F.a.p/loops.h'
+      [149/496] Generating
+      'numpy/_core/libloops_autovec.dispatch.h_baseline.a.p/loops.h'
+      [150/496] Generating
+      'numpy/_core/libloops_autovec.dispatch.h_baseline.a.p/loops_autovec.dispatch.c'
+      [151/496] Generating
+      'numpy/_core/libloops_autovec.dispatch.h_AVX2.a.p/loops_autovec.dispatch.c'
+      [152/496] Generating
+      'numpy/_core/lib_simd.dispatch.h_baseline.a.p/_simd_inc.h'
+      [153/496] Generating
+      'numpy/_core/lib_simd.dispatch.h_SSE42.a.p/_simd_data.inc'
+      [154/496] Generating
+      'numpy/_core/libloops_unary_complex.dispatch.h_FMA3__AVX2.a.p/loops.h'
+      [155/496] Generating
+      'numpy/_core/libloops_unary_fp.dispatch.h_SSE41.a.p/loops_unary_fp.dispatch.c'
+      [156/496] Generating
+      'numpy/_core/lib_simd.dispatch.h_AVX2.a.p/_simd_inc.h'
+      [157/496] Generating
+      'numpy/_core/lib_simd.dispatch.h_SSE42.a.p/_simd_inc.h'
+      [158/496] Generating
+      'numpy/_core/lib_simd.dispatch.h_AVX2.a.p/_simd_data.inc'
+      [159/496] Generating
+      'numpy/_core/lib_simd.dispatch.h_baseline.a.p/_simd_data.inc'
+      [160/496] Generating
+      'numpy/_core/libloops_autovec.dispatch.h_AVX2.a.p/loops.h'
+      [161/496] Generating
+      'numpy/_core/lib_simd.dispatch.h_FMA3__AVX2.a.p/_simd_inc.h'
+      [162/496] Generating
+      'numpy/_core/lib_simd.dispatch.h_FMA3.a.p/_simd_data.inc'
+      [163/496] Generating
+      'numpy/_core/lib_simd.dispatch.h_FMA3.a.p/_simd_inc.h'
+      [164/496] Generating
+      'numpy/_core/lib_simd.dispatch.h_FMA3__AVX2.a.p/_simd_data.inc'
+      [165/496] Generating
+      'numpy/_core/lib_simd.dispatch.h_AVX512F.a.p/_simd_data.inc'
+      [166/496] Generating
+      'numpy/_core/lib_simd.dispatch.h_AVX512_SKX.a.p/_simd_inc.h'
+      [167/496] Generating
+      'numpy/_core/lib_simd.dispatch.h_AVX512_SKX.a.p/_simd_data.inc'
+      [168/496] Generating
+      'numpy/_core/lib_simd.dispatch.h_AVX512F.a.p/_simd_inc.h'
+      [169/496] Generating numpy/random/_bounded_integer_pxd with a custom
+      command
+      [170/496] Generating
+      'numpy/_core/lib_simd.dispatch.h_AVX2.a.p/_simd.dispatch.c'
+      [171/496] Generating
+      'numpy/_core/lib_simd.dispatch.h_baseline.a.p/_simd.dispatch.c'
+      [172/496] Generating numpy/random/__init__.pxd with a custom command
+      [173/496] Generating numpy/random/_bounded_integer_pyx with a custom
+      command
+      [174/496] Generating
+      'numpy/_core/lib_simd.dispatch.h_SSE42.a.p/_simd.dispatch.c'
+      [175/496] Generating
+      'numpy/_core/_multiarray_tests.cpython-311-x86_64-linux-gnu.so.p/_multiarray_tests.c'
+      [176/496] Generating
+      'numpy/_core/lib_simd.dispatch.h_FMA3__AVX2.a.p/_simd.dispatch.c'
+      [177/496] Generating
+      'numpy/_core/_multiarray_tests.cpython-311-x86_64-linux-gnu.so.p/templ_common.h'
+      [178/496] Generating
+      'numpy/_core/lib_simd.dispatch.h_AVX512_SKX.a.p/_simd.dispatch.c'
+      [179/496] Generating numpy/random/__init__.py with a custom command
+      [180/496] Generating numpy/_core/_umath_doc_generated with a custom
+      command
+      [181/496] Generating numpy/random/_generator.pyx with a custom command
+      [182/496] Generating
+      'numpy/_core/lib_simd.dispatch.h_FMA3.a.p/_simd.dispatch.c'
+      [183/496] Generating numpy/random/bit_generator.pxd with a custom
+      command
+      [184/496] Generating numpy/random/_common.pxd with a custom command
+      [185/496] Generating numpy/random/c_distributions.pxd with a custom
+      command
+      [186/496] Generating numpy/random/mtrand.pyx with a custom command
+      [187/496] Generating
+      'numpy/_core/lib_simd.dispatch.h_AVX512F.a.p/_simd.dispatch.c'
+      [188/496] Generating
+      'numpy/_core/_umath_tests.cpython-311-x86_64-linux-gnu.so.p/_umath_tests.c'
+      [189/496] Compiling C object
+      numpy/_core/lib_umath_tests.dispatch.h_SSE41.a.p/src_umath__umath_tests.dispatch.c.o
+      [190/496] Compiling C object
+      numpy/_core/libnpymath.a.p/meson-generated_ieee754.c.o
+      [191/496] Compiling C object
+      numpy/_core/lib_umath_tests.dispatch.h_baseline.a.p/src_umath__umath_tests.dispatch.c.o
+      [192/496] Compiling C object
+      numpy/_core/libnpymath.a.p/meson-generated_npy_math_complex.c.o
+      [193/496] Compiling C object
+      numpy/_core/libnpymath.a.p/src_npymath_npy_math.c.o
+      [194/496] Compiling C object
+      numpy/_core/lib_umath_tests.dispatch.h_AVX2.a.p/src_umath__umath_tests.dispatch.c.o
+      [195/496] Compiling C object
+      numpy/_core/libloops_exponent_log.dispatch.h_baseline.a.p/meson-generated_loops_exponent_log.dispatch.c.o
+      [196/496] Compiling C object
+      numpy/_core/libloops_arithmetic.dispatch.h_SSE41.a.p/meson-generated_loops_arithmetic.dispatch.c.o
+      [197/496] Compiling C object
+      numpy/_core/libloops_arithmetic.dispatch.h_baseline.a.p/meson-generated_loops_arithmetic.dispatch.c.o
+      [198/496] Compiling C++ object
+      numpy/_core/libnpymath.a.p/src_npymath_halffloat.cpp.o
+      [199/496] Compiling C object
+      numpy/_core/libargfunc.dispatch.h_baseline.a.p/meson-generated_argfunc.dispatch.c.o
+      [200/496] Compiling C object
+      numpy/_core/libargfunc.dispatch.h_SSE42.a.p/meson-generated_argfunc.dispatch.c.o
+      [201/496] Compiling C object
+      numpy/_core/libloops_hyperbolic.dispatch.h_baseline.a.p/meson-generated_loops_hyperbolic.dispatch.c.o
+      [202/496] Compiling C object
+      numpy/_core/libloops_arithmetic.dispatch.h_AVX512_SKX.a.p/meson-generated_loops_arithmetic.dispatch.c.o
+      [203/496] Compiling C object
+      numpy/_core/libloops_exponent_log.dispatch.h_AVX512F.a.p/meson-generated_loops_exponent_log.dispatch.c.o
+      [204/496] Compiling C object
+      numpy/_core/libloops_arithmetic.dispatch.h_AVX2.a.p/meson-generated_loops_arithmetic.dispatch.c.o
+      [205/496] Compiling C object
+      numpy/_core/libargfunc.dispatch.h_AVX2.a.p/meson-generated_argfunc.dispatch.c.o
+      [206/496] Compiling C object
+      numpy/_core/libloops_exponent_log.dispatch.h_FMA3__AVX2.a.p/meson-generated_loops_exponent_log.dispatch.c.o
+      [207/496] Compiling C object
+      numpy/_core/libargfunc.dispatch.h_AVX512_SKX.a.p/meson-generated_argfunc.dispatch.c.o
+      [208/496] Compiling C object
+      numpy/_core/libloops_arithmetic.dispatch.h_AVX512F.a.p/meson-generated_loops_arithmetic.dispatch.c.o
+      [209/496] Compiling C object
+      numpy/_core/libloops_hyperbolic.dispatch.h_AVX512_SKX.a.p/meson-generated_loops_hyperbolic.dispatch.c.o
+      [210/496] Compiling C object
+      numpy/_core/libloops_exponent_log.dispatch.h_AVX512_SKX.a.p/meson-generated_loops_exponent_log.dispatch.c.o
+      [211/496] Compiling C object
+      numpy/_core/libloops_arithm_fp.dispatch.h_baseline.a.p/meson-generated_loops_arithm_fp.dispatch.c.o
+      [212/496] Compiling C object
+      numpy/_core/libloops_hyperbolic.dispatch.h_FMA3__AVX2.a.p/meson-generated_loops_hyperbolic.dispatch.c.o
+      [213/496] Compiling C object
+      numpy/_core/libloops_logical.dispatch.h_baseline.a.p/meson-generated_loops_logical.dispatch.c.o
+      [214/496] Compiling C object
+      numpy/_core/libloops_trigonometric.dispatch.h_baseline.a.p/meson-generated_loops_trigonometric.dispatch.c.o
+      [215/496] Compiling C object
+      numpy/_core/libloops_modulo.dispatch.h_baseline.a.p/meson-generated_loops_modulo.dispatch.c.o
+      [216/496] Compiling C object
+      numpy/_core/libloops_umath_fp.dispatch.h_baseline.a.p/meson-generated_loops_umath_fp.dispatch.c.o
+      [217/496] Compiling C object
+      numpy/_core/libloops_logical.dispatch.h_AVX2.a.p/meson-generated_loops_logical.dispatch.c.o
+      [218/496] Compiling C object
+      numpy/_core/libloops_logical.dispatch.h_AVX512_SKX.a.p/meson-generated_loops_logical.dispatch.c.o
+      [219/496] Compiling C object
+      numpy/_core/libloops_trigonometric.dispatch.h_FMA3__AVX2.a.p/meson-generated_loops_trigonometric.dispatch.c.o
+      [220/496] Compiling C object
+      numpy/_core/libloops_arithm_fp.dispatch.h_FMA3__AVX2.a.p/meson-generated_loops_arithm_fp.dispatch.c.o
+      [221/496] Compiling C++ object
+      numpy/_core/libsimd_qsort_16bit.dispatch.h_AVX512_ICL.a.p/src_npysort_simd_qsort_16bit.dispatch.cpp.o
+      [222/496] Compiling C object
+      numpy/_core/libloops_trigonometric.dispatch.h_AVX512F.a.p/meson-generated_loops_trigonometric.dispatch.c.o
+      [223/496] Compiling C object
+      numpy/_core/libloops_unary_complex.dispatch.h_baseline.a.p/meson-generated_loops_unary_complex.dispatch.c.o
+      [224/496] Generating
+      'numpy/_core/_multiarray_umath.cpython-311-x86_64-linux-gnu.so.p/arraytypes.h'
+      [225/496] Generating
+      'numpy/_core/_multiarray_umath.cpython-311-x86_64-linux-gnu.so.p/npy_sort.h'
+      [226/496] Generating
+      'numpy/_core/_multiarray_umath.cpython-311-x86_64-linux-gnu.so.p/arraytypes.c'
+      [227/496] Generating
+      'numpy/_core/_multiarray_umath.cpython-311-x86_64-linux-gnu.so.p/einsum.c'
+      [228/496] Compiling C object
+      numpy/_core/libloops_unary.dispatch.h_baseline.a.p/meson-generated_loops_unary.dispatch.c.o
+      [229/496] Generating
+      'numpy/_core/_multiarray_umath.cpython-311-x86_64-linux-gnu.so.p/einsum_sumprod.c'
+      [230/496] Compiling C object
+      numpy/_core/libloops_unary_complex.dispatch.h_AVX512F.a.p/meson-generated_loops_unary_complex.dispatch.c.o
+      [231/496] Generating
+      'numpy/_core/_multiarray_umath.cpython-311-x86_64-linux-gnu.so.p/nditer_templ.c'
+      [232/496] Generating
+      'numpy/_core/_multiarray_umath.cpython-311-x86_64-linux-gnu.so.p/templ_common.h'
+      [233/496] Compiling C object
+      numpy/_core/libloops_unary_complex.dispatch.h_FMA3__AVX2.a.p/meson-generated_loops_unary_complex.dispatch.c.o
+      [234/496] Generating
+      'numpy/_core/_multiarray_umath.cpython-311-x86_64-linux-gnu.so.p/scalartypes.c'
+      [235/496] Generating
+      'numpy/_core/_multiarray_umath.cpython-311-x86_64-linux-gnu.so.p/loops.h'
+      [236/496] Generating
+      'numpy/_core/_multiarray_umath.cpython-311-x86_64-linux-gnu.so.p/loops_utils.h'
+      [237/496] Generating
+      'numpy/_core/_multiarray_umath.cpython-311-x86_64-linux-gnu.so.p/funcs.inc'
+      [238/496] Generating
+      'numpy/_core/_multiarray_umath.cpython-311-x86_64-linux-gnu.so.p/loops.c'
+      [239/496] Compiling C object
+      numpy/_core/libloops_unary_fp_le.dispatch.h_baseline.a.p/meson-generated_loops_unary_fp_le.dispatch.c.o
+      [240/496] Generating
+      'numpy/_core/_multiarray_umath.cpython-311-x86_64-linux-gnu.so.p/matmul.h'
+      [241/496] Generating
+      'numpy/_core/_multiarray_umath.cpython-311-x86_64-linux-gnu.so.p/matmul.c'
+      [242/496] Compiling C object
+      numpy/_core/libloops_unary.dispatch.h_AVX512_SKX.a.p/meson-generated_loops_unary.dispatch.c.o
+      [243/496] Generating
+      'numpy/_core/_multiarray_umath.cpython-311-x86_64-linux-gnu.so.p/scalarmath.c'
+      [244/496] Compiling C object
+      numpy/_core/libloops_unary.dispatch.h_AVX2.a.p/meson-generated_loops_unary.dispatch.c.o
+      [245/496] Compiling C object
+      numpy/_core/libloops_unary_fp.dispatch.h_SSE41.a.p/meson-generated_loops_unary_fp.dispatch.c.o
+      [246/496] Compiling C object
+      numpy/_core/libloops_unary_fp_le.dispatch.h_SSE41.a.p/meson-generated_loops_unary_fp_le.dispatch.c.o
+      [247/496] Generating
+      'numpy/_core/_multiarray_umath.cpython-311-x86_64-linux-gnu.so.p/lowlevel_strided_loops.c'
+      [248/496] Compiling C object
+      numpy/random/libnpyrandom.a.p/src_distributions_logfactorial.c.o
+      [249/496] Compiling C object
+      numpy/random/libnpyrandom.a.p/src_distributions_random_mvhg_count.c.o
+      [250/496] Compiling C object
+      numpy/_core/libloops_unary_fp.dispatch.h_baseline.a.p/meson-generated_loops_unary_fp.dispatch.c.o
+      [251/496] Compiling C object
+      numpy/_core/libloops_umath_fp.dispatch.h_AVX512_SKX.a.p/meson-generated_loops_umath_fp.dispatch.c.o
+      [252/496] Compiling C object
+      numpy/random/libnpyrandom.a.p/src_distributions_random_mvhg_marginals.c.o
+      [253/496] Compiling C object
+      numpy/random/libnpyrandom.a.p/src_distributions_random_hypergeometric.c.o
+      [254/496] Compiling C object
+      numpy/_core/libloops_comparison.dispatch.h_baseline.a.p/meson-generated_loops_comparison.dispatch.c.o
+      [255/496] Compiling C object
+      numpy/random/libnpyrandom.a.p/src_distributions_distributions.c.o
+      [256/496] Compiling C object
+      numpy/_core/libloops_comparison.dispatch.h_SSE42.a.p/meson-generated_loops_comparison.dispatch.c.o
+      [257/496] Compiling C object
+      numpy/_core/libloops_minmax.dispatch.h_baseline.a.p/meson-generated_loops_minmax.dispatch.c.o
+      [258/496] Compiling C object
+      numpy/_core/libloops_comparison.dispatch.h_AVX2.a.p/meson-generated_loops_comparison.dispatch.c.o
+      [259/496] Compiling Cython source /testbed/numpy/random/_philox.pyx
+      [260/496] Compiling C object
+      numpy/_core/libloops_comparison.dispatch.h_AVX512F.a.p/meson-generated_loops_comparison.dispatch.c.o
+      [261/496] Linking static target numpy/_core/libnpymath.a
+      [262/496] Compiling Cython source /testbed/numpy/random/_pcg64.pyx
+      [263/496] Compiling C object
+      numpy/_core/libloops_minmax.dispatch.h_AVX512_SKX.a.p/meson-generated_loops_minmax.dispatch.c.o
+      [264/496] Compiling Cython source /testbed/numpy/random/_mt19937.pyx
+      [265/496] Compiling Cython source numpy/random/_bounded_integers.pyx
+      [266/496] Compiling C object
+      numpy/_core/_multiarray_tests.cpython-311-x86_64-linux-gnu.so.p/src_common_npy_hashtable.c.o
+      [267/496] Linking static target numpy/_core/lib_umath_tests_mtargets.a
+      [268/496] Compiling C object
+      numpy/_core/_multiarray_tests.cpython-311-x86_64-linux-gnu.so.p/src_common_npy_argparse.c.o
+      [269/496] Compiling Cython source /testbed/numpy/random/_sfc64.pyx
+      [270/496] Compiling C object
+      numpy/_core/_multiarray_tests.cpython-311-x86_64-linux-gnu.so.p/src_common_mem_overlap.c.o
+      [271/496] Compiling C object
+      numpy/_core/libloops_minmax.dispatch.h_AVX2.a.p/meson-generated_loops_minmax.dispatch.c.o
+      [272/496] Compiling C object
+      numpy/_core/_umath_tests.cpython-311-x86_64-linux-gnu.so.p/src_common_npy_cpu_features.c.o
+      [273/496] Compiling C object
+      numpy/_core/_struct_ufunc_tests.cpython-311-x86_64-linux-gnu.so.p/src_umath__struct_ufunc_tests.c.o
+      [274/496] Compiling C object
+      numpy/_core/_operand_flag_tests.cpython-311-x86_64-linux-gnu.so.p/src_umath__operand_flag_tests.c.o
+      [275/496] Compiling C object
+      numpy/_core/_umath_tests.cpython-311-x86_64-linux-gnu.so.p/meson-generated__umath_tests.c.o
+      [276/496] Compiling Cython source /testbed/numpy/random/bit_generator.pyx
+      [277/496] Compiling C object
+      numpy/_core/libloops_comparison.dispatch.h_AVX512_SKX.a.p/meson-generated_loops_comparison.dispatch.c.o
+      [278/496] Compiling C object
+      numpy/_core/_multiarray_tests.cpython-311-x86_64-linux-gnu.so.p/meson-generated__multiarray_tests.c.o
+      [279/496] Compiling C object
+      numpy/_core/_multiarray_umath.cpython-311-x86_64-linux-gnu.so.p/meson-generated_einsum.c.o
+      [280/496] Compiling Cython source numpy/random/_generator.pyx
+      FAILED: [code=1]
+      numpy/random/_generator.cpython-311-x86_64-linux-gnu.so.p/numpy/random/_generator.pyx.c
+      cython -M --fast-fail -3 numpy/random/_generator.pyx -o
+      numpy/random/_generator.cpython-311-x86_64-linux-gnu.so.p/numpy/random/_generator.pyx.c
+
+      Error compiling Cython file:
+      ------------------------------------------------------------
+      ...
+                      np.issubdtype(cov.dtype, np.complexfloating)):
+                  raise TypeError("mean and cov must not be complex")
+
+              if size is None:
+                  shape = []
+              elif isinstance(size, (int, long, np.integer)):
+                                          ^
+      ------------------------------------------------------------
+
+      numpy/random/_generator.pyx:3760:36: undeclared name not builtin: long
+      [281/496] Compiling Cython source /testbed/numpy/random/_common.pyx
+      [282/496] Compiling C++ object
+      numpy/_core/libsimd_qsort.dispatch.h_AVX512_SKX.a.p/src_npysort_simd_qsort.dispatch.cpp.o
+      [283/496] Compiling C object
+      numpy/_core/_rational_tests.cpython-311-x86_64-linux-gnu.so.p/src_umath__rational_tests.c.o
+      [284/496] Compiling C object
+      numpy/_core/_multiarray_umath.cpython-311-x86_64-linux-gnu.so.p/meson-generated_nditer_templ.c.o
+      [285/496] Compiling C object
+      numpy/_core/_multiarray_umath.cpython-311-x86_64-linux-gnu.so.p/meson-generated_matmul.c.o
+      [286/496] Compiling Cython source numpy/random/mtrand.pyx
+      [287/496] Compiling C object
+      numpy/_core/_multiarray_umath.cpython-311-x86_64-linux-gnu.so.p/meson-generated_scalartypes.c.o
+      [288/496] Compiling C object
+      numpy/_core/_multiarray_umath.cpython-311-x86_64-linux-gnu.so.p/meson-generated_loops.c.o
+      [289/496] Compiling C object
+      numpy/_core/_multiarray_umath.cpython-311-x86_64-linux-gnu.so.p/meson-generated_einsum_sumprod.c.o
+      [290/496] Compiling C object
+      numpy/_core/lib_simd.dispatch.h_baseline.a.p/meson-generated__simd.dispatch.c.o
+      [291/496] Compiling C object
+      numpy/_core/libloops_autovec.dispatch.h_baseline.a.p/meson-generated_loops_autovec.dispatch.c.o
+      [292/496] Compiling C object
+      numpy/_core/lib_simd.dispatch.h_FMA3.a.p/meson-generated__simd.dispatch.c.o
+      [293/496] Compiling C object
+      numpy/_core/lib_simd.dispatch.h_SSE42.a.p/meson-generated__simd.dispatch.c.o
+      [294/496] Compiling C object
+      numpy/_core/lib_simd.dispatch.h_AVX2.a.p/meson-generated__simd.dispatch.c.o
+      [295/496] Compiling C object
+      numpy/_core/_multiarray_umath.cpython-311-x86_64-linux-gnu.so.p/meson-generated_scalarmath.c.o
+      [296/496] Compiling C object
+      numpy/_core/lib_simd.dispatch.h_FMA3__AVX2.a.p/meson-generated__simd.dispatch.c.o
+      [297/496] Compiling C object
+      numpy/_core/lib_simd.dispatch.h_AVX512_SKX.a.p/meson-generated__simd.dispatch.c.o
+      [298/496] Compiling C object
+      numpy/_core/lib_simd.dispatch.h_AVX512F.a.p/meson-generated__simd.dispatch.c.o
+      [299/496] Compiling C object
+      numpy/_core/_multiarray_umath.cpython-311-x86_64-linux-gnu.so.p/meson-generated_arraytypes.c.o
+      [300/496] Compiling C object
+      numpy/_core/_multiarray_umath.cpython-311-x86_64-linux-gnu.so.p/meson-generated_lowlevel_strided_loops.c.o
+      [301/496] Compiling C object
+      numpy/_core/libloops_autovec.dispatch.h_AVX2.a.p/meson-generated_loops_autovec.dispatch.c.o
+      ninja: build stopped: subcommand failed.
+
+Resolved 1 package in 2ms
+Prepared 1 package in 38.79s
+Installed 1 package in 21ms
+ + numpy==2.0.0.dev0 (from file:///testbed)
+Resolved 7 packages in 5ms
+Installed 7 packages in 3ms
+ + certifi==2025.8.3
+ + charset-normalizer==3.4.3
+ + dill==0.4.0
+ + idna==3.10
+ + pillow==11.3.0
+ + requests==2.32.5
+ + urllib3==2.5.0
+Name: numpy
+Version: 2.0.0.dev0
+Location: /testbed/.venv/lib/python3.11/site-packages
+Requires:
+Required-by:
+>>>>> Init Succeeded
+Running performance test for commit...
+Running test /gso_test_0.py 5 times...
+  Iteration 1/5
+  Iteration 2/5
+  Iteration 3/5
+  Iteration 4/5
+  Iteration 5/5
+>>>>> Tests Passed
+Running test /gso_test_1.py 5 times...
+  Iteration 1/5
+  Iteration 2/5
+  Iteration 3/5
+  Iteration 4/5
+  Iteration 5/5
+>>>>> Tests Passed
+Running test /gso_test_2.py 5 times...
+  Iteration 1/5
+  Iteration 2/5
+  Iteration 3/5
+  Iteration 4/5
+  Iteration 5/5
+>>>>> Tests Passed
+Running test /gso_test_3.py 5 times...
+  Iteration 1/5
+  Iteration 2/5
+  Iteration 3/5
+  Iteration 4/5
+  Iteration 5/5
+>>>>> Tests Passed
+Running test /gso_test_4.py 5 times...
+  Iteration 1/5
+  Iteration 2/5
+  Iteration 3/5
+  Iteration 4/5
+  Iteration 5/5
+>>>>> Tests Passed
+Running test /gso_test_5.py 5 times...
+  Iteration 1/5
+  Iteration 2/5
+  Iteration 3/5
+  Iteration 4/5
+  Iteration 5/5
+>>>>> Tests Passed
+Running test /gso_test_6.py 5 times...
+  Iteration 1/5
+  Iteration 2/5
+  Iteration 3/5
+  Iteration 4/5
+  Iteration 5/5
+>>>>> Tests Passed
+Running test /gso_test_7.py 5 times...
+  Iteration 1/5
+  Iteration 2/5
+  Iteration 3/5
+  Iteration 4/5
+  Iteration 5/5
+>>>>> Tests Passed
+Running test /gso_test_8.py 5 times...
+  Iteration 1/5
+  Iteration 2/5
+  Iteration 3/5
+  Iteration 4/5
+  Iteration 5/5
+>>>>> Tests Passed
+Running test /gso_test_9.py 5 times...
+  Iteration 1/5
+  Iteration 2/5
+  Iteration 3/5
+  Iteration 4/5
+  Iteration 5/5
+>>>>> Tests Passed
+Running test /gso_test_10.py 5 times...
+  Iteration 1/5
+  Iteration 2/5
+  Iteration 3/5
+  Iteration 4/5
+  Iteration 5/5
+>>>>> Tests Passed
+Running test /gso_test_11.py 5 times...
+  Iteration 1/5
+  Iteration 2/5
+  Iteration 3/5
+  Iteration 4/5
+  Iteration 5/5
+>>>>> Tests Passed
+Running test /gso_test_12.py 5 times...
+  Iteration 1/5
+  Iteration 2/5
+  Iteration 3/5
+  Iteration 4/5
+  Iteration 5/5
+>>>>> Tests Passed
+Running test /gso_test_13.py 5 times...
+  Iteration 1/5
+  Iteration 2/5
+  Iteration 3/5
+  Iteration 4/5
+  Iteration 5/5
+>>>>> Tests Passed
+Running test /gso_test_14.py 5 times...
+  Iteration 1/5
+  Iteration 2/5
+  Iteration 3/5
+  Iteration 4/5
+  Iteration 5/5
+>>>>> Tests Passed
+Running test /gso_test_15.py 5 times...
+  Iteration 1/5
+  Iteration 2/5
+  Iteration 3/5
+  Iteration 4/5
+  Iteration 5/5
+>>>>> Tests Passed
+Running test /gso_test_16.py 5 times...
+  Iteration 1/5
+  Iteration 2/5
+  Iteration 3/5
+  Iteration 4/5
+  Iteration 5/5
+>>>>> Tests Passed
+Running test /gso_test_17.py 5 times...
+  Iteration 1/5
+  Iteration 2/5
+  Iteration 3/5
+  Iteration 4/5
+  Iteration 5/5
+>>>>> Tests Passed
+>>>>> Start Commit Output
+>>>>> Test 0
+Execution time: 0.009819s
+Execution time: 0.018810s
+Execution time: 0.014484s
+Execution time: 0.010355s
+Execution time: 0.008194s
+>>>>> Test 1
+Execution time: 0.004890s
+Execution time: 0.004885s
+Execution time: 0.010130s
+Execution time: 0.004927s
+Execution time: 0.004965s
+Execution time: 0.004790s
+Execution time: 0.005605s
+Execution time: 0.005437s
+Execution time: 0.006234s
+Execution time: 0.005002s
+>>>>> Test 2
+Execution time: 0.068391s
+Execution time: 0.034533s
+Execution time: 0.050007s
+Execution time: 0.042138s
+Execution time: 0.037709s
+Execution time: 0.063348s
+Execution time: 0.037933s
+Execution time: 0.039581s
+Execution time: 0.038794s
+Execution time: 0.038309s
+>>>>> Test 3
+Execution time: 0.018028s
+Execution time: 0.023909s
+Execution time: 0.027781s
+Execution time: 0.019167s
+Execution time: 0.018950s
+>>>>> Test 4
+Execution time: 0.114838s
+Execution time: 0.080348s
+Execution time: 0.076308s
+Execution time: 0.075558s
+Execution time: 0.099696s
+Execution time: 0.091256s
+Execution time: 0.132869s
+Execution time: 0.123630s
+Execution time: 0.075285s
+Execution time: 0.079943s
+>>>>> Test 5
+Execution time: 0.021073s
+Execution time: 0.018454s
+Execution time: 0.024035s
+Execution time: 0.024689s
+Execution time: 0.032680s
+Execution time: 0.031011s
+Execution time: 0.020435s
+Execution time: 0.020393s
+Execution time: 0.020356s
+Execution time: 0.018816s
+>>>>> Test 6
+Execution time: 0.036053s
+Execution time: 0.031828s
+Execution time: 0.033138s
+Execution time: 0.031355s
+Execution time: 0.033071s
+Execution time: 0.032947s
+Execution time: 0.041171s
+Execution time: 0.036061s
+Execution time: 0.032650s
+Execution time: 0.031007s
+>>>>> Test 7
+Execution time: 0.011342s
+Execution time: 0.007609s
+Execution time: 0.012111s
+Execution time: 0.008276s
+Execution time: 0.013469s
+Execution time: 0.007796s
+Execution time: 0.018191s
+Execution time: 0.009119s
+Execution time: 0.010015s
+Execution time: 0.007834s
+>>>>> Test 8
+Execution time: 0.033872s
+Execution time: 0.047201s
+Execution time: 0.059005s
+Execution time: 0.035339s
+Execution time: 0.036159s
+Execution time: 0.035713s
+Execution time: 0.033660s
+Execution time: 0.031646s
+Execution time: 0.036038s
+Execution time: 0.035175s
+>>>>> Test 9
+Execution time: 0.056794s
+Execution time: 0.035392s
+Execution time: 0.044842s
+Execution time: 0.035954s
+Execution time: 0.037666s
+>>>>> Test 10
+Execution time: 0.011896s
+Execution time: 0.008956s
+Execution time: 0.010091s
+Execution time: 0.008109s
+Execution time: 0.010779s
+Execution time: 0.008262s
+Execution time: 0.009270s
+Execution time: 0.007783s
+Execution time: 0.014376s
+Execution time: 0.008425s
+>>>>> Test 11
+Execution time: 0.272008s
+Execution time: 0.182957s
+Execution time: 0.191456s
+Execution time: 0.197468s
+Execution time: 0.215392s
+>>>>> Test 12
+Execution time: 0.019685s
+Execution time: 0.017724s
+Execution time: 0.018300s
+Execution time: 0.018299s
+Execution time: 0.018788s
+>>>>> Test 13
+Execution time: 0.017339s
+Execution time: 0.017121s
+Execution time: 0.014444s
+Execution time: 0.015340s
+Execution time: 0.014863s
+>>>>> Test 14
+Execution time: 0.005288s
+Execution time: 0.004689s
+Execution time: 0.007023s
+Execution time: 0.004574s
+Execution time: 0.006315s
+Execution time: 0.004509s
+Execution time: 0.005634s
+Execution time: 0.004572s
+Execution time: 0.007064s
+Execution time: 0.004353s
+>>>>> Test 15
+Execution time: 0.048261s
+Execution time: 0.035874s
+Execution time: 0.041492s
+Execution time: 0.035341s
+Execution time: 0.038250s
+Execution time: 0.036899s
+Execution time: 0.036640s
+Execution time: 0.038854s
+Execution time: 0.036308s
+Execution time: 0.055398s
+>>>>> Test 16
+Execution time: 0.002959s
+Execution time: 0.003119s
+Execution time: 0.003473s
+Execution time: 0.003024s
+Execution time: 0.002771s
+>>>>> Test 17
+Execution time: 0.028638s
+Execution time: 0.026425s
+Execution time: 0.028428s
+Execution time: 0.028072s
+Execution time: 0.037763s
+Execution time: 0.031342s
+Execution time: 0.030220s
+Execution time: 0.037460s
+Execution time: 0.032826s
+Execution time: 0.031501s
+>>>>> End Commit Output

@@ -163,7 +163,7 @@ def run_instances(
                     print(task.exception_tb)
 
     # clean up all containers
-    cleanup_docker(client)
+    # cleanup_docker(client)
 
     if hr_tasks:
         results = run_tasks_in_parallel_iter(
@@ -194,7 +194,7 @@ def run_instances(
         print(f"{len(failed)} instance images failed to build.")
 
     # clean up all containers
-    cleanup_docker(client)
+    # cleanup_docker(client)
 
 
 def main(

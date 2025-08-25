@@ -71,8 +71,8 @@ async def evaluate_predictions(request: EvaluationRequest):
                     status_code=500,
                     detail={
                         "message": "Could not find report path in evaluation script output.",
-                        "stdout": process.stdout,
-                        "stderr": process.stderr,
+                        "process.stdout": process.stdout,
+                        "process.stderr": process.stderr,
                     }
                 )
 
@@ -89,8 +89,8 @@ async def evaluate_predictions(request: EvaluationRequest):
                     detail={
                         "message": "Evaluation report file not found at the expected path.",
                         "path": report_path,
-                        "stdout": process.stdout,
-                        "stderr": process.stderr,
+                        "process.stdout": process.stdout if process else None,
+                        "process.stderr": process.stderr if process else None,
                     }
                 )
 
@@ -99,8 +99,10 @@ async def evaluate_predictions(request: EvaluationRequest):
                 status_code=500,
                 detail={
                     "message": "Evaluation script failed to execute.",
-                    "stdout": e.stdout,
-                    "stderr": e.stderr
+                    "e.stdout": e.stdout,
+                    "e.stderr": e.stderr,
+                    "process.stdout": process.stdout if process else None,
+                    "process.stderr": process.stderr if process else None,
                 }
             )
         except Exception as e:

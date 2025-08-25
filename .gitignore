@@ -162,9 +162,9 @@ cython_debug/
 #.idea/
 
 # Project specific
-logs
+# logs
 install_logs
-reports/
+# reports/
 plots/
 tmp/
 eval_outputs

@@ -34,7 +34,7 @@ def run_api_test():
     }
 
     # 4. Define the API endpoint
-    api_url = "http://localhost:8000/evaluate"
+    api_url = "http://localhost:8080/evaluate"
 
     print(f"Sending request to {api_url}...")
     print("Payload summary:")
