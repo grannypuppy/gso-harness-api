@@ -30,7 +30,5 @@ ENV PATH="/root/.local/bin:$PATH"
 RUN uv sync
 ENV PATH="/app/.venv/bin:$PATH"
 
-RUN bash ./src/gso/harness/scripts/pull_images.sh
-
 # 4. Command to run the FastAPI application
-CMD ["uvicorn", "harness_api.main:app", "--host", "0.0.0.0", "--port", "8000", "--reload"]
+CMD ["bash", "./harness_api/main.sh"]

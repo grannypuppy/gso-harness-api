@@ -45,7 +45,7 @@ def run_api_test():
 
     try:
         # 5. Send the POST request
-        response = requests.post(api_url, json=payload, timeout=7200) # Set a long timeout
+        response = requests.post(api_url, json=payload, timeout=7200000) # Set a long timeout
 
         # 6. Process the response
         if response.status_code == 200:

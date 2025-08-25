@@ -1,0 +1,52 @@
+{
+  "summary": {
+    "total_instances": 102,
+    "total_predictions": 7,
+    "completed_instances": 7,
+    "incomplete_instances": 0,
+    "passed_instances": 3,
+    "base_failed_instances": 2,
+    "patch_failed_instances": 0,
+    "test_failed_instances": 2,
+    "empty_patch_instances": 0,
+    "error_instances": 0,
+    "opt_base": 1,
+    "opt_commit": 0,
+    "opt_main": 0,
+    "k": 1
+  },
+  "instance_sets": {
+    "completed_ids": [
+      "abetlen__llama-cpp-python-218d361",
+      "huggingface__datasets-c5464b3",
+      "numpy__numpy-19bfa3f",
+      "numpy__numpy-7853cbc",
+      "numpy__numpy-7ff7ec7",
+      "numpy__numpy-83c780d",
+      "numpy__numpy-ef5e545"
+    ],
+    "passed_ids": [
+      "numpy__numpy-19bfa3f",
+      "numpy__numpy-7ff7ec7",
+      "numpy__numpy-ef5e545"
+    ],
+    "base_failed_ids": [
+      "abetlen__llama-cpp-python-218d361",
+      "huggingface__datasets-c5464b3"
+    ],
+    "patch_failed_ids": [],
+    "test_failed_ids": [
+      "numpy__numpy-7853cbc",
+      "numpy__numpy-83c780d"
+    ],
+    "empty_patch_ids": [],
+    "error_ids": [],
+    "opt_base_ids": [
+      "numpy__numpy-7ff7ec7"
+    ],
+    "opt_commit_ids": [],
+    "opt_main_ids": []
+  },
+  "schema_version": 1,
+  "opt_stats": {}
+}
